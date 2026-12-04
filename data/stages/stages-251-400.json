@@ -1,0 +1,5336 @@
+[
+ {
+  "id": 251,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چهارراه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ب",
+     "ا",
+     "گ",
+     "ش",
+     "ر"
+    ],
+    "targets": [
+     "بار",
+     "برگ",
+     "سرب",
+     "گرشاسب"
+    ],
+    "bonus": [
+     "ابر",
+     "اسب"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 252,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ برج ساعت",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "تیم",
+      "clue": "گروه ورزشکاران",
+      "dir": "down",
+      "row": 0,
+      "col": 7
+     },
+     {
+      "answer": "کتری",
+      "clue": "ظرف آب جوش",
+      "dir": "across",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "کیوی",
+      "clue": "میوه‌ی سبز با دانه‌های ریز سیاه",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "قلم‌مو",
+      "clue": "ابزار نقاش",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 253,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ا",
+     "ب",
+     "و",
+     "ه"
+    ],
+    "targets": [
+     "ابر",
+     "ابرو",
+     "بهار",
+     "روباه"
+    ],
+    "bonus": [
+     "بار",
+     "راه",
+     "هوا",
+     "بره",
+     "اره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 254,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ برج ساعت",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«چشم‌داشت به آینده» — کدام واژه است؟",
+    "answers": [
+     "امید"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ا» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ پارک مرکزی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ی",
+     "م",
+     "ا",
+     "د"
+    ],
+    "targets": [
+     "امید",
+     "دامن",
+     "دنیا",
+     "میدان"
+    ],
+    "bonus": [
+     "دام",
+     "نام",
+     "نیم",
+     "یاد",
+     "دما"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 256,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "دما",
+      "clue": "میزان گرمی",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "ریحان",
+      "clue": "سبزی معطر کنار سفره",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "نویسنده",
+      "clue": "کتاب می‌نویسد",
+      "dir": "down",
+      "row": 2,
+      "col": 4
+     },
+     {
+      "answer": "لبخند",
+      "clue": "خنده‌ی بی‌صدا",
+      "dir": "across",
+      "row": 6,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 257,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ میدان نقش",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "ک",
+     "ا",
+     "ن",
+     "ر"
+    ],
+    "targets": [
+     "رمان",
+     "کمان",
+     "منار",
+     "کرمان"
+    ],
+    "bonus": [
+     "رام",
+     "کار",
+     "کمر",
+     "کنار",
+     "کرم",
+     "مار",
+     "نام",
+     "نمک",
+     "ران"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 258,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: آنچه در مدرسه می‌آموزیم.",
+    "answers": [
+     "درس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «د» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 259,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ برج ساعت",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ک",
+     "ش",
+     "ن",
+     "گ"
+    ],
+    "targets": [
+     "جشن",
+     "جنگ",
+     "گنج",
+     "گنجشک"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 260,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ خیابان اصلی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "ش",
+     "م",
+     "ر",
+     "ی"
+    ],
+    "targets": [
+     "ریش",
+     "شیر",
+     "میش",
+     "شمشیر"
+    ],
+    "bonus": []
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "آتش‌نشان",
+      "clue": "شعله‌ها را خاموش می‌کند",
+      "dir": "across",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "تهران",
+      "clue": "پایتخت ایران",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "شترمرغ",
+      "clue": "بزرگ‌ترین پرنده‌ی بی‌پرواز",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "شتر",
+      "clue": "کشتی بیابان",
+      "dir": "down",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "خوشه‌خوشه روی تاک می‌رسد؛ اگر خشک شود کشمش می‌شود.",
+    "answers": [
+     "انگور"
+    ],
+    "hint": "شیره‌اش شیرین است."
+   }
+  ]
+ },
+ {
+  "id": 261,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "گ",
+     "ر",
+     "ا",
+     "د",
+     "ب",
+     "ل"
+    ],
+    "targets": [
+     "گرد",
+     "یاد",
+     "دریا",
+     "بادگیر"
+    ],
+    "bonus": [
+     "ابر",
+     "باد",
+     "بار",
+     "بال",
+     "برگ",
+     "بید",
+     "دار",
+     "دیر",
+     "گلابی",
+     "یار",
+     "گلاب",
+     "دیگ",
+     "بیل",
+     "بالگرد"
+    ],
+    "decoyIdx": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": 262,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سایه‌ی برج",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "سبزی دراز یا گرد که سوپ و خورش دارد. این چیست؟",
+    "answers": [
+     "کدو"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ک» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 263,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ سایه‌ی برج",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ر",
+     "ی",
+     "ک",
+     "د"
+    ],
+    "targets": [
+     "دور",
+     "روی",
+     "کویر",
+     "رودکی"
+    ],
+    "bonus": [
+     "دیر",
+     "رود",
+     "کدو"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 264,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سایه‌ی برج",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "امتحان",
+      "clue": "آزمون دانش",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "لوت",
+      "clue": "بیابان داغ جنوب‌شرقی ایران",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "گلیم",
+      "clue": "زیرانداز بافته بدون پرز",
+      "dir": "down",
+      "row": 2,
+      "col": 5
+     },
+     {
+      "answer": "باتری",
+      "clue": "منبع کوچک انرژی",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 265,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "ا",
+     "ن",
+     "ب",
+     "آ",
+     "ت"
+    ],
+    "targets": [
+     "بنا",
+     "تاب",
+     "آبان",
+     "آبنبات"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«آنچه تنفس می‌کنیم» — کدام واژه است؟",
+    "answers": [
+     "هوا"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ه» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 267,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ میدان بزرگ",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "د",
+     "م",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "دام",
+     "مادر",
+     "مداد",
+     "مرداد"
+    ],
+    "bonus": [
+     "دار",
+     "داد",
+     "درد",
+     "رام",
+     "مار",
+     "مرد",
+     "دما"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "شهاب",
+      "clue": "خط نورانی گذرا در آسمان شب",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "همسر",
+      "clue": "شریک زندگی",
+      "dir": "down",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "answer": "تمساح",
+      "clue": "خزنده‌ی بزرگ دندان‌تیز رودخانه",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "چرخ",
+      "clue": "دایره‌ای که می‌غلتد",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ تابلوی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ی",
+     "ن",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "ران",
+     "یار",
+     "انار",
+     "ایران"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 270,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ بازارچه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ن",
+     "چ",
+     "م",
+     "د"
+    ],
+    "targets": [
+     "چمن",
+     "دام",
+     "دامن",
+     "چمدان"
+    ],
+    "bonus": [
+     "نام",
+     "دما"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "سبز و دراز و خنک؛ با پنیر و گردو لقمه‌ی صبحانه است.",
+    "answers": [
+     "خیار"
+    ],
+    "hint": "در سالاد هست."
+   }
+  ]
+ },
+ {
+  "id": 271,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کتابخانه‌ی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ل",
+     "م",
+     "ا",
+     "ق",
+     "ه"
+    ],
+    "targets": [
+     "قلم",
+     "قله",
+     "ماه",
+     "ملاقه"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 272,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ میدان بزرگ",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "نقره",
+      "clue": "فلز سپید و درخشان",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "بخار",
+      "clue": "آب گرم‌شده در هوا",
+      "dir": "down",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "answer": "دیوار",
+      "clue": "بخش عمودی ساختمان",
+      "dir": "down",
+      "row": 1,
+      "col": 3
+     },
+     {
+      "answer": "ماهواره",
+      "clue": "جسمی که دور زمین می‌چرخد",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 273,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ بندر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ا",
+     "ج",
+     "ف",
+     "ن",
+     "س"
+    ],
+    "targets": [
+     "جان",
+     "نان",
+     "فنجان",
+     "فسنجان"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ میدان بزرگ",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: سقف نیم‌کروی.",
+    "answers": [
+     "گنبد"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «گ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "land": 3,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در میدان بزرگ",
+  "timeLimit": 450,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "چ",
+     "ا",
+     "ه",
+     "ر",
+     "ی"
+    ],
+    "targets": [
+     "چهار",
+     "دایه",
+     "دریا",
+     "دریاچه"
+    ],
+    "bonus": [
+     "چای",
+     "چاه",
+     "دار",
+     "دیر",
+     "راه",
+     "یار",
+     "یاد",
+     "دره",
+     "اره",
+     "چادر",
+     "ریه"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کتلت",
+      "clue": "غذای سرخ‌شده‌ی گوشت و سیب‌زمینی",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "شب‌تاب",
+      "clue": "حشره‌ای که در تاریکی می‌درخشد",
+      "dir": "across",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "شغال",
+      "clue": "جانور شبیه روباه که زوزه می‌کشد",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "فوتبال",
+      "clue": "بازی توپ با پا",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ تابلوی شهر",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "فسنجان",
+      "clue": "خورش گردو و انار",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "گوجه",
+      "clue": "میوه‌ی سرخ آب‌دار سالاد",
+      "dir": "down",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "answer": "سوزن",
+      "clue": "با آن لباس می‌دوزند",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "اهواز",
+      "clue": "مرکز خوزستان",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کوچه‌ی کتاب‌فروشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ش",
+     "و",
+     "خ",
+     "گ"
+    ],
+    "targets": [
+     "روش",
+     "گوش",
+     "خورش",
+     "خرگوش"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 278,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ تابلوی شهر",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "شهر امام رضا. این چیست؟",
+    "answers": [
+     "مشهد"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «م» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 279,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ ردیف دکان‌ها",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "ی",
+     "آ",
+     "ر",
+     "ا",
+     "ط",
+     "ک"
+    ],
+    "targets": [
+     "کار",
+     "کرم",
+     "آرام",
+     "آمریکا"
+    ],
+    "bonus": [
+     "رام",
+     "کمر",
+     "مار",
+     "یار"
+    ],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 280,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ گذر نقاشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "ح",
+     "چ",
+     "ه",
+     "ن",
+     "م",
+     "ا"
+    ],
+    "targets": [
+     "چکمه",
+     "کمان",
+     "نامه",
+     "کمانچه"
+    ],
+    "bonus": [
+     "چاه",
+     "چمن",
+     "چانه",
+     "کاه",
+     "ماه",
+     "نام",
+     "نمک"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کوسه",
+      "clue": "ماهی بزرگ شکارچی",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "خزر",
+      "clue": "بزرگ‌ترین دریاچه‌ی جهان",
+      "dir": "down",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "ماه",
+      "clue": "همراه شبانه‌ی زمین",
+      "dir": "down",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "زرافه",
+      "clue": "بلندترین جانور",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "سرخ و آبدار؛ بی او املت و سالاد بی‌رنگ‌اند.",
+    "answers": [
+     "گوجه"
+    ],
+    "hint": "رب از او درست می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 281,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ شب چراغان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "چ",
+     "ر",
+     "گ",
+     "خ",
+     "ن"
+    ],
+    "targets": [
+     "چرخ",
+     "چنگ",
+     "رنگ",
+     "خرچنگ"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 282,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کتابخانه‌ی شهر",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«گروه ورزشکاران» — کدام واژه است؟",
+    "answers": [
+     "تیم"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ت» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 283,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کوی هنرمندان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ل",
+     "گ",
+     "ب",
+     "ی",
+     "ا"
+    ],
+    "targets": [
+     "بال",
+     "بیل",
+     "گلاب",
+     "گلابی"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 284,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کتابخانه‌ی شهر",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "میمون",
+      "clue": "جانور بازیگوش که از درخت بالا می‌رود",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "دانش‌آموز",
+      "clue": "کسی که به مدرسه می‌رود",
+      "dir": "across",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "اقیانوس",
+      "clue": "بزرگ‌ترین پهنه‌های آبی زمین",
+      "dir": "down",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "فرانسه",
+      "clue": "کشور برج ایفل",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 285,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ بام شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ن",
+     "ن",
+     "ر",
+     "م",
+     "ب",
+     "د"
+    ],
+    "targets": [
+     "ابر",
+     "دار",
+     "بندر",
+     "نردبان"
+    ],
+    "bonus": [
+     "باد",
+     "بار",
+     "بام",
+     "دام",
+     "دامن",
+     "رام",
+     "مار",
+     "مرد",
+     "مادر",
+     "نام",
+     "نان",
+     "نرد",
+     "رمان",
+     "مربا"
+    ],
+    "decoyIdx": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": 286,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ بندر",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: خواسته‌ی دل.",
+    "answers": [
+     "آرزو"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «آ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 287,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دروازه‌ی شرقی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ر",
+     "س",
+     "ف",
+     "ب",
+     "ا"
+    ],
+    "targets": [
+     "زار",
+     "ساز",
+     "سرب",
+     "سرباز"
+    ],
+    "bonus": [
+     "ابر",
+     "اسب",
+     "بار",
+     "باز",
+     "برف",
+     "راز",
+     "سبز",
+     "سفر"
+    ],
+    "decoyIdx": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": 288,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ بندر",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "توت‌فرنگی",
+      "clue": "میوه‌ی سرخ و کوچک با دانه‌های بیرونی",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "شوید",
+      "clue": "سبزی خوش‌بو برای باقالی‌پلو",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "خاک",
+      "clue": "زمین زیر پای ماست",
+      "dir": "down",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "اسفند",
+      "clue": "آخرین ماه سال",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 289,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ مترو",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ر",
+     "ز",
+     "ف",
+     "ع",
+     "ن"
+    ],
+    "targets": [
+     "راز",
+     "ران",
+     "ناز",
+     "زعفران"
+    ],
+    "bonus": [
+     "زار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 290,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ محله‌ی قدیم",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ر",
+     "ی",
+     "ت",
+     "س"
+    ],
+    "targets": [
+     "ترس",
+     "یار",
+     "ساری",
+     "راستی"
+    ],
+    "bonus": [
+     "تار",
+     "تیر",
+     "سیر",
+     "یاس",
+     "تاس"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "اول کرم بود، بعد در پیله پنهان شد، حالا با بال‌های رنگی پرواز می‌کند.",
+    "answers": [
+     "پروانه"
+    ],
+    "hint": "گل‌ها را دوست دارد."
+   }
+  ]
+ },
+ {
+  "id": 291,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دالان بازار",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ت",
+     "و",
+     "ن",
+     "س"
+    ],
+    "targets": [
+     "ترس",
+     "تنور",
+     "ستون",
+     "سنتور"
+    ],
+    "bonus": [
+     "نور",
+     "سرو"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 292,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کوچه‌ی کتاب‌فروشان",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "خواب",
+      "clue": "هنگام استراحت شب",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "فضا",
+      "clue": "پهنه‌ی بی‌انتهای بالای زمین",
+      "dir": "down",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "اتوبوس",
+      "clue": "وسیله‌ی حمل مسافر شهری",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "سطل",
+      "clue": "ظرف حمل آب",
+      "dir": "down",
+      "row": 3,
+      "col": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 293,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ پل سنگی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ه",
+     "ر",
+     "ی",
+     "ن",
+     "ا"
+    ],
+    "targets": [
+     "ریه",
+     "انار",
+     "ایران",
+     "رایانه"
+    ],
+    "bonus": [
+     "راه",
+     "هنر",
+     "یار",
+     "اره",
+     "ران"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 294,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کوچه‌ی کتاب‌فروشان",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "ضد فراموشی. این چیست؟",
+    "answers": [
+     "یاد"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ی» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 295,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ خانه‌ی ساعت‌ساز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "س",
+     "ک",
+     "ی",
+     "خ",
+     "و"
+    ],
+    "targets": [
+     "سرخ",
+     "خروس",
+     "کویر",
+     "کیخسرو"
+    ],
+    "bonus": [
+     "خرس",
+     "خیس",
+     "روی",
+     "سیر",
+     "سرو"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 296,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ ردیف دکان‌ها",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "زلزله",
+      "clue": "لرزش ناگهانی زمین",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "خروس",
+      "clue": "ساعت زنده‌ی روستا",
+      "dir": "across",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "راستی",
+      "clue": "ضد دروغ",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "کوله‌پشتی",
+      "clue": "کیف پشتی کوهنوردان",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 297,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ بالکن",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "ی",
+     "ر",
+     "ا",
+     "ه",
+     "ا",
+     "ن"
+    ],
+    "targets": [
+     "یار",
+     "انار",
+     "ایران",
+     "رایانه"
+    ],
+    "bonus": [
+     "راه",
+     "ریش",
+     "شاه",
+     "شانه",
+     "شیر",
+     "شهر",
+     "شنا",
+     "شاهین",
+     "هنر",
+     "شاهی",
+     "اره",
+     "ران",
+     "ریه"
+    ],
+    "decoyIdx": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": 298,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ ردیف دکان‌ها",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«بازی راکت و توپ» — کدام واژه است؟",
+    "answers": [
+     "تنیس"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ت» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 299,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ خیابان اصلی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ت",
+     "ز",
+     "ر",
+     "ا",
+     "ی",
+     "ب"
+    ],
+    "targets": [
+     "بیت",
+     "تار",
+     "ربات",
+     "باتری"
+    ],
+    "bonus": [
+     "ابر",
+     "بار",
+     "باز",
+     "بازی",
+     "تاب",
+     "تیر",
+     "تیز",
+     "تبر",
+     "راز",
+     "ریز",
+     "زار",
+     "زیر",
+     "زیبا",
+     "یار"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 300,
+  "land": 3,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "ساعت‌ساز بزرگ",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ح",
+     "و",
+     "ز",
+     "ک",
+     "ر",
+     "ا",
+     "ه"
+    ],
+    "targets": [
+     "هوا",
+     "دارو",
+     "داور",
+     "هزار",
+     "دروازه"
+    ],
+    "bonus": [
+     "اردک",
+     "دار",
+     "دور",
+     "راه",
+     "راز",
+     "رود",
+     "روز",
+     "زار",
+     "زرد",
+     "زود",
+     "کار",
+     "کاه",
+     "کوه",
+     "کوزه"
+    ],
+    "decoyIdx": [
+     1,
+     4
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "بیستون",
+      "clue": "کتیبه‌ی داریوش بر سنگ",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "بادمجان",
+      "clue": "سبزی بنفش‌رنگ",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "پرگار",
+      "clue": "برای رسم دایره",
+      "dir": "down",
+      "row": 3,
+      "col": 2
+     },
+     {
+      "answer": "جوراب",
+      "clue": "پوشش پا زیر کفش",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     },
+     {
+      "answer": "شربت",
+      "clue": "نوشیدنی شیرین و خنک",
+      "dir": "across",
+      "row": 7,
+      "col": 1
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "کوچک و کوشاست؛ در تابستان برای زمستان انبار می‌کند.",
+    "answers": [
+     "مورچه"
+    ],
+    "hint": "گروهی زندگی می‌کند."
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: مکعب شش‌وجهی بازی.",
+    "answers": [
+     "تاس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ت» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 301,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "حروفِ بازارچه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ف",
+     "ج",
+     "ن",
+     "ا",
+     "ر",
+     "ع",
+     "ز"
+    ],
+    "targets": [
+     "راز",
+     "ران",
+     "زار",
+     "ناز",
+     "زعفران"
+    ],
+    "bonus": [
+     "جان"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 302,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ شب چراغان",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "هشت پا دارد و تار می‌بافد ولی خیاط نیست.",
+    "answers": [
+     "عنکبوت"
+    ],
+    "hint": "در گوشه‌ی دیوار زندگی می‌کند."
+   }
+  ]
+ },
+ {
+  "id": 303,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "حروفِ گذر نقاشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ی",
+     "غ",
+     "ر",
+     "م"
+    ],
+    "targets": [
+     "سیر",
+     "سیم",
+     "مرغ",
+     "مسیر",
+     "سیمرغ"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 304,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ شب چراغان",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کفشدوزک",
+      "clue": "حشره‌ی سرخ خال‌دار",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "نیرو",
+      "clue": "آنچه جسم را حرکت می‌دهد",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "بلوط",
+      "clue": "درختی که میوه‌اش میلوط است",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "شهریور",
+      "clue": "ماه ششم سال",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 305,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "حروفِ محله‌ی قدیم",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "س",
+     "ت",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "تار",
+     "ترس",
+     "سرو",
+     "سوار",
+     "روستا"
+    ],
+    "bonus": [
+     "تاس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ کوی هنرمندان",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "کشور تاج‌محل. این چیست؟",
+    "answers": [
+     "هند"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ه» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 307,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های چهارراه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "خ",
+     "و",
+     "م",
+     "ن",
+     "ه",
+     "ا"
+    ],
+    "targets": [
+     "ماه",
+     "نام",
+     "هوا",
+     "نامه",
+     "هامون"
+    ],
+    "bonus": [
+     "خانه",
+     "خام",
+     "خون",
+     "نوه"
+    ],
+    "decoyIdx": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": 308,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ کوی هنرمندان",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کمانچه",
+      "clue": "ساز زهی آرشه‌ای",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "سمنان",
+      "clue": "استانی میان تهران و خراسان",
+      "dir": "across",
+      "row": 3,
+      "col": 2
+     },
+     {
+      "answer": "نوروز",
+      "clue": "جشن آغاز بهار",
+      "dir": "down",
+      "row": 3,
+      "col": 4
+     },
+     {
+      "answer": "تلسکوپ",
+      "clue": "دوربین آسمان‌نگر",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 309,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "پ",
+     "ا",
+     "ی",
+     "ن",
+     "ه"
+    ],
+    "targets": [
+     "پیر",
+     "هنر",
+     "یار",
+     "پنیر",
+     "پیراهن"
+    ],
+    "bonus": [
+     "راه",
+     "اره",
+     "ران",
+     "ریه"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 310,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ چهارراه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "و",
+     "ی",
+     "ف",
+     "د",
+     "ر"
+    ],
+    "targets": [
+     "دور",
+     "روی",
+     "نرد",
+     "نیرو",
+     "فریدون"
+    ],
+    "bonus": [
+     "دیر",
+     "رود",
+     "نور",
+     "نود"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«امتیاز امتحان» — کدام واژه است؟",
+    "answers": [
+     "نمره"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ن» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 311,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های پارک مرکزی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "ر",
+     "ی",
+     "و",
+     "ه",
+     "ر"
+    ],
+    "targets": [
+     "روی",
+     "شهر",
+     "شیر",
+     "هوش",
+     "شهریور"
+    ],
+    "bonus": [
+     "روش",
+     "ریش",
+     "ریه"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 312,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ بام شهر",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "تخته‌نرد",
+      "clue": "بازی با تاس و مهره",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "خیاط",
+      "clue": "لباس می‌دوزد",
+      "dir": "down",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "پاک‌کن",
+      "clue": "نوشته را از بین می‌برد",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     },
+     {
+      "answer": "ریه",
+      "clue": "اندام تنفس",
+      "dir": "across",
+      "row": 5,
+      "col": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 313,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های میدان نقش",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ب",
+     "ر",
+     "ا",
+     "و"
+    ],
+    "targets": [
+     "ابر",
+     "ابرو",
+     "جارو",
+     "جواب",
+     "جوراب"
+    ],
+    "bonus": [
+     "بار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 314,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ بام شهر",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "نامه‌رسان قدیم بود و حالا نماد صلح است.",
+    "answers": [
+     "کبوتر"
+    ],
+    "hint": "بال‌های سفید دارد."
+   }
+  ]
+ },
+ {
+  "id": 315,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های برج ساعت",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ر",
+     "م",
+     "ی",
+     "و"
+    ],
+    "targets": [
+     "روی",
+     "نور",
+     "نیم",
+     "نیرو",
+     "نیمرو"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 316,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ دروازه‌ی شرقی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کویر",
+      "clue": "بیابان نمک‌زار مرکزی ایران",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "بامیه",
+      "clue": "شیرینی سرخ‌شده‌ی ماه رمضان",
+      "dir": "across",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "بندر",
+      "clue": "جای پهلو گرفتن کشتی",
+      "dir": "down",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "بربری",
+      "clue": "نان ضخیم با زبانه‌ی دراز",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 317,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "م",
+     "ه",
+     "ی",
+     "س",
+     "ه"
+    ],
+    "targets": [
+     "سایه",
+     "سیاه",
+     "ماسه",
+     "ماهی",
+     "همسایه"
+    ],
+    "bonus": [
+     "سیم",
+     "ماه",
+     "یاس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 318,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ دروازه‌ی شرقی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: لباس با آن بسته می‌شود.",
+    "answers": [
+     "زیپ"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ز» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 319,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های سایه‌ی برج",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ر",
+     "ف",
+     "و",
+     "س",
+     "ی"
+    ],
+    "targets": [
+     "سرو",
+     "سیر",
+     "سرود",
+     "سفید",
+     "فردوسی"
+    ],
+    "bonus": [
+     "دور",
+     "دیر",
+     "رود",
+     "روی",
+     "سرد",
+     "سفر",
+     "درس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 320,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "ز",
+     "ن",
+     "د",
+     "ی",
+     "ا"
+    ],
+    "targets": [
+     "نام",
+     "امید",
+     "دامن",
+     "دنیا",
+     "میدان"
+    ],
+    "bonus": [
+     "دام",
+     "زمان",
+     "زمین",
+     "میز",
+     "ناز",
+     "نیم",
+     "یاد",
+     "یزد",
+     "دما"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کهکشان",
+      "clue": "مجموعه‌ی میلیاردها ستاره",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "شویدپلو",
+      "clue": "پلوی سبز با شوید",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "بیابان",
+      "clue": "سرزمین خشک و پر ماسه",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "قله",
+      "clue": "بالاترین نقطه‌ی کوه",
+      "dir": "across",
+      "row": 5,
+      "col": 2
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "شهر بادگیرها. این چیست؟",
+    "answers": [
+     "یزد"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ی» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 321,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "ب",
+     "ق",
+     "ا",
+     "س",
+     "ه"
+    ],
+    "targets": [
+     "اسب",
+     "بام",
+     "ماه",
+     "ماسه",
+     "مسابقه"
+    ],
+    "bonus": [
+     "قاب",
+     "ساق"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 322,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ مترو",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "حرف‌های ما را تکرار می‌کند و رنگارنگ است.",
+    "answers": [
+     "طوطی"
+    ],
+    "hint": "در قفس یا باغ زندگی می‌کند."
+   }
+  ]
+ },
+ {
+  "id": 323,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های میدان بزرگ",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "خ",
+     "ر",
+     "ا",
+     "ت"
+    ],
+    "targets": [
+     "تار",
+     "تیر",
+     "خار",
+     "خیار",
+     "تاریخ"
+    ],
+    "bonus": [
+     "یار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 324,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ مترو",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "گنبد",
+      "clue": "سقف نیم‌کروی",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "تابستان",
+      "clue": "گرم‌ترین فصل سال",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "اسب‌آبی",
+      "clue": "جانور بزرگ رودخانه‌های آفریقا",
+      "dir": "down",
+      "row": 2,
+      "col": 5
+     },
+     {
+      "answer": "ببر",
+      "clue": "گربه‌سان بزرگ راه‌راه",
+      "dir": "across",
+      "row": 6,
+      "col": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 325,
+  "land": 3,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در تابلوی شهر",
+  "timeLimit": 450,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "د",
+     "ا",
+     "و",
+     "ش",
+     "ر"
+    ],
+    "targets": [
+     "دریا",
+     "شوید",
+     "دیوار",
+     "رادیو",
+     "داریوش"
+    ],
+    "bonus": [
+     "دار",
+     "دور",
+     "دیر",
+     "دارو",
+     "رود",
+     "روش",
+     "روی",
+     "ریش",
+     "شیر",
+     "شاد",
+     "یار",
+     "یاد",
+     "شادی",
+     "داور"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "سرو",
+      "clue": "درخت همیشه‌سبز بلند",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "ذره‌بین",
+      "clue": "اشیا را بزرگ می‌کند",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "بازو",
+      "clue": "بخش بالای دست",
+      "dir": "down",
+      "row": 1,
+      "col": 3
+     },
+     {
+      "answer": "ویولن",
+      "clue": "ساز زهی کوچک آرشه‌دار",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 326,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ دالان بازار",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«ریزترین ذره‌ی ماده» — کدام واژه است؟",
+    "answers": [
+     "اتم"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ا» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 327,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های تابلوی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ت",
+     "ر",
+     "ز",
+     "و"
+    ],
+    "targets": [
+     "تار",
+     "راز",
+     "روز",
+     "زار",
+     "ترازو"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 328,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ دالان بازار",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "موتور",
+      "clue": "قلب ماشین",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "دیگ",
+      "clue": "ظرف بزرگ پخت",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "خوشنویسی",
+      "clue": "هنر زیبانویسی",
+      "dir": "across",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "answer": "قارچ",
+      "clue": "گیاه بدون برگ که زیر سایه می‌روید",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 329,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های کتابخانه‌ی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ا",
+     "م",
+     "ل",
+     "د",
+     "د"
+    ],
+    "targets": [
+     "رام",
+     "مرد",
+     "مادر",
+     "مداد",
+     "مرداد"
+    ],
+    "bonus": [
+     "دار",
+     "داد",
+     "دام",
+     "درد",
+     "مار",
+     "دما",
+     "مدال"
+    ],
+    "decoyIdx": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ پارک مرکزی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "ن",
+     "ا",
+     "ر",
+     "ق",
+     "م"
+    ],
+    "targets": [
+     "قاره",
+     "نامه",
+     "نقره",
+     "نمره",
+     "قهرمان"
+    ],
+    "bonus": [
+     "راه",
+     "رام",
+     "ماه",
+     "مار",
+     "مهر",
+     "نام",
+     "هنر",
+     "رمان",
+     "اره",
+     "ران",
+     "منار",
+     "قرن"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: پارچه‌ی نقاشی.",
+    "answers": [
+     "بوم"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ب» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 331,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های بندر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ه",
+     "ر",
+     "و",
+     "خ"
+    ],
+    "targets": [
+     "اره",
+     "خار",
+     "راه",
+     "هوا",
+     "خواهر"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 332,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ پل سنگی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "نخودچی",
+      "clue": "تنقلات نخود بو داده",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "کاروان‌سرا",
+      "clue": "مهمان‌خانه‌ی قدیمی راه‌ها",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "آشپز",
+      "clue": "غذا می‌پزد",
+      "dir": "down",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "زیرزمین",
+      "clue": "طبقه‌ی زیر خانه",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 333,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های کوچه‌ی کتاب‌فروشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ن",
+     "د",
+     "ی",
+     "چ",
+     "ا"
+    ],
+    "targets": [
+     "چادر",
+     "چنار",
+     "دریا",
+     "دنیا",
+     "دارچین"
+    ],
+    "bonus": [
+     "چای",
+     "دار",
+     "دیر",
+     "نرد",
+     "یار",
+     "یاد",
+     "ران",
+     "چین"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 334,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ پل سنگی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "دو کوهان یا یک کوهان دارد و بدون آب هفته‌ها راه می‌رود.",
+    "answers": [
+     "شتر"
+    ],
+    "hint": "کشتی بیابان نام دارد."
+   }
+  ]
+ },
+ {
+  "id": 335,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های ردیف دکان‌ها",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "ه",
+     "د",
+     "ز",
+     "ر",
+     "و",
+     "ا"
+    ],
+    "targets": [
+     "هوا",
+     "دارو",
+     "داور",
+     "هزار",
+     "دروازه"
+    ],
+    "bonus": [
+     "ابر",
+     "ابرو",
+     "باد",
+     "بار",
+     "باز",
+     "بهار",
+     "دار",
+     "دور",
+     "راه",
+     "راز",
+     "رود",
+     "روز",
+     "روباه",
+     "زار"
+    ],
+    "decoyIdx": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": 336,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ خانه‌ی ساعت‌ساز",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "سرب",
+      "clue": "فلز سنگین و نرم",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "بالش",
+      "clue": "زیر سر",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "آبان",
+      "clue": "ماه هشتم سال",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "آلمان",
+      "clue": "کشور برلین",
+      "dir": "across",
+      "row": 2,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 337,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های شب چراغان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ت",
+     "س",
+     "ن",
+     "ب",
+     "ی"
+    ],
+    "targets": [
+     "بیت",
+     "سیب",
+     "بیست",
+     "تنیس",
+     "بستنی"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 338,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ خانه‌ی ساعت‌ساز",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "جای نماز. این چیست؟",
+    "answers": [
+     "مسجد"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «م» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 339,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های کوی هنرمندان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ب",
+     "ک",
+     "ر",
+     "ت"
+    ],
+    "targets": [
+     "بیت",
+     "تبر",
+     "تیر",
+     "کتری",
+     "کبریت"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 340,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ میدان نقش",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ف",
+     "د",
+     "د",
+     "ا",
+     "م",
+     "ا",
+     "ب"
+    ],
+    "targets": [
+     "باد",
+     "بام",
+     "مداد",
+     "بادام",
+     "بامداد"
+    ],
+    "bonus": [
+     "داد",
+     "دام",
+     "دما"
+    ],
+    "decoyIdx": [
+     0
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "آمریکا",
+      "clue": "قاره‌ی غرب اقیانوس اطلس",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "تلویزیون",
+      "clue": "صفحه‌ی تصویر خانه",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "سیاوش",
+      "clue": "شاهزاده‌ی بی‌گناه شاهنامه",
+      "dir": "across",
+      "row": 5,
+      "col": 3
+     },
+     {
+      "answer": "سوسک",
+      "clue": "حشره‌ای با بال‌های سخت",
+      "dir": "down",
+      "row": 5,
+      "col": 3
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«جای نگه‌داری لباس» — کدام واژه است؟",
+    "answers": [
+     "کمد"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ک» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 341,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های بام شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ک",
+     "ل",
+     "و",
+     "ت",
+     "پ"
+    ],
+    "targets": [
+     "پلو",
+     "توپ",
+     "لوت",
+     "پوست",
+     "تلسکوپ"
+    ],
+    "bonus": [
+     "پول",
+     "پتو",
+     "سوپ",
+     "پتک"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 342,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ بالکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "خرطوم دارد و عاج؛ از همه‌ی جانوران خشکی سنگین‌تر است.",
+    "answers": [
+     "فیل"
+    ],
+    "hint": "در هندوستان بسیار است."
+   }
+  ]
+ },
+ {
+  "id": 343,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های دروازه‌ی شرقی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "چ",
+     "ا",
+     "ن",
+     "د",
+     "ر",
+     "خ"
+    ],
+    "targets": [
+     "چادر",
+     "چنار",
+     "دریا",
+     "دنیا",
+     "دارچین"
+    ],
+    "bonus": [
+     "چای",
+     "چرخ",
+     "خار",
+     "خرد",
+     "خیار",
+     "دار",
+     "دیر",
+     "نرد",
+     "یار",
+     "یاد",
+     "ران",
+     "چین"
+    ],
+    "decoyIdx": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": 344,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ بالکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "تاس",
+      "clue": "مکعب شش‌وجهی بازی",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "ملافه",
+      "clue": "پارچه‌ای که بر تشک می‌کشند",
+      "dir": "across",
+      "row": 1,
+      "col": 2
+     },
+     {
+      "answer": "مرغ",
+      "clue": "تخم می‌گذارد",
+      "dir": "down",
+      "row": 1,
+      "col": 2
+     },
+     {
+      "answer": "باغ",
+      "clue": "زمین پردرخت میوه",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 345,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های مترو",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ل",
+     "ا",
+     "ق",
+     "ب",
+     "ا"
+    ],
+    "targets": [
+     "بال",
+     "قاب",
+     "قلب",
+     "بالا",
+     "باقلوا"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 346,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ خیابان اصلی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: مسابقه را قضاوت می‌کند.",
+    "answers": [
+     "داور"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «د» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 347,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های دالان بازار",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "س",
+     "ز",
+     "ت",
+     "ا",
+     "م"
+    ],
+    "targets": [
+     "ساز",
+     "نام",
+     "زمان",
+     "ماست",
+     "زمستان"
+    ],
+    "bonus": [
+     "ناز",
+     "اتم",
+     "تاس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 348,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ خیابان اصلی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کانادا",
+      "clue": "کشور برگ افرا",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "گلخانه",
+      "clue": "محل پرورش گل زیر سقف شیشه‌ای",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "آرنج",
+      "clue": "مفصل میان بازو و ساعد",
+      "dir": "down",
+      "row": 4,
+      "col": 1
+     },
+     {
+      "answer": "دروازه",
+      "clue": "ورودی بزرگ شهر",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 349,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های پل سنگی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ا",
+     "م",
+     "ی",
+     "س"
+    ],
+    "targets": [
+     "نام",
+     "نیم",
+     "یاس",
+     "نسیم",
+     "سینما"
+    ],
+    "bonus": [
+     "سیم"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 350,
+  "land": 3,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "نگهبان بزرگ‌راه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ح",
+     "ن",
+     "ا",
+     "د",
+     "ا",
+     "ت",
+     "س",
+     "ل"
+    ],
+    "targets": [
+     "تاس",
+     "داس",
+     "دانا",
+     "استاد",
+     "داستان"
+    ],
+    "bonus": [
+     "دست",
+     "سال",
+     "سالن",
+     "ساحل",
+     "نسل"
+    ],
+    "decoyIdx": [
+     0,
+     7
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "مانتو",
+      "clue": "روپوش بلند",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "لامپ",
+      "clue": "روشنایی اتاق",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "کبریت",
+      "clue": "چوب آتش‌زنه",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     },
+     {
+      "answer": "نیمه‌شب",
+      "clue": "دل شب",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "ساعت",
+      "clue": "زمان را نشان می‌دهد",
+      "dir": "across",
+      "row": 5,
+      "col": 2
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "خانه‌ی شاهان. این چیست؟",
+    "answers": [
+     "کاخ"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ک» آغاز می‌شود."
+   },
+   {
+    "type": "riddle",
+    "question": "گردنش بالای برگ‌های بلندترین درختان می‌رسد.",
+    "answers": [
+     "زرافه"
+    ],
+    "hint": "لک‌لکی‌ها بلندترین جانورند."
+   }
+  ]
+ },
+ {
+  "id": 351,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های خانه‌ی ساعت‌ساز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "ت",
+     "د",
+     "ا",
+     "ا",
+     "ی"
+    ],
+    "targets": [
+     "باد",
+     "بیت",
+     "تاب",
+     "یاد",
+     "ادبیات"
+    ],
+    "bonus": [
+     "بید"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 352,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ بازارچه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "آلبالو",
+      "clue": "میوه‌ی ترش و سرخ",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "سه‌تار",
+      "clue": "ساز سه‌سیم ایرانی",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "ساحل",
+      "clue": "کنار دریا",
+      "dir": "down",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "دوست",
+      "clue": "یار مهربان",
+      "dir": "across",
+      "row": 5,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 353,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های بالکن",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "چ",
+     "ر",
+     "ت",
+     "ه"
+    ],
+    "targets": [
+     "بچه",
+     "بره",
+     "تبر",
+     "تره",
+     "تربچه"
+    ],
+    "bonus": [
+     "چتر"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 354,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ بازارچه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«سرزمین اهرام» — کدام واژه است؟",
+    "answers": [
+     "مصر"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «م» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 355,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های خیابان اصلی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ب",
+     "ز",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "اسب",
+     "راز",
+     "ساز",
+     "سبز",
+     "سرباز"
+    ],
+    "bonus": [
+     "ابر",
+     "بار",
+     "باز",
+     "زار",
+     "سرب"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 356,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ گذر نقاشان",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "دایی",
+      "clue": "برادر مادر",
+      "dir": "across",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "اصفهان",
+      "clue": "نصف جهان",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "فندق",
+      "clue": "مغز ریز و قهوه‌ای",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "پیانو",
+      "clue": "ساز با کلیدهای سیاه و سفید",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 357,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های بازارچه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ش",
+     "ر",
+     "ز",
+     "ت",
+     "ک"
+    ],
+    "targets": [
+     "تار",
+     "رشت",
+     "شتر",
+     "شکر",
+     "کشتزار"
+    ],
+    "bonus": [
+     "راز",
+     "زار",
+     "کار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 358,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ گذر نقاشان",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: چکش بزرگ.",
+    "answers": [
+     "پتک"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «پ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 359,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های گذر نقاشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ی",
+     "ا",
+     "ن",
+     "ر"
+    ],
+    "targets": [
+     "جان",
+     "جای",
+     "یار",
+     "ایرج",
+     "انجیر"
+    ],
+    "bonus": [
+     "ران"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 360,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ برج ساعت",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ب",
+     "د",
+     "ر",
+     "ن",
+     "و"
+    ],
+    "targets": [
+     "بید",
+     "دور",
+     "بندر",
+     "نیرو",
+     "دوربین"
+    ],
+    "bonus": [
+     "بوی",
+     "دیر",
+     "رود",
+     "روی",
+     "نرد",
+     "نور",
+     "نود"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "عکس",
+      "clue": "تصویر ثبت‌شده",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "سینی",
+      "clue": "برای بردن ظرف‌ها",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "گنجشک",
+      "clue": "پرنده‌ی ریز شهرها",
+      "dir": "across",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "کاهو",
+      "clue": "برگ سبز سالاد",
+      "dir": "down",
+      "row": 2,
+      "col": 5
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "پرنده‌ام ولی نمی‌پرم؛ فراک سیاه‌وسفید پوشیده‌ام و روی یخ زندگی می‌کنم.",
+    "answers": [
+     "پنگوئن"
+    ],
+    "hint": "در قطب جنوب است."
+   }
+  ]
+ },
+ {
+  "id": 361,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "واژه‌های محله‌ی قدیم",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ن",
+     "ا",
+     "ز",
+     "د"
+    ],
+    "targets": [
+     "زود",
+     "ناز",
+     "وزن",
+     "زانو",
+     "نوزاد"
+    ],
+    "bonus": [
+     "نود"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 362,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ محله‌ی قدیم",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "خزنده‌ی بی‌پا. این چیست؟",
+    "answers": [
+     "مار"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «م» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 363,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های چهارراه",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ی",
+     "ا",
+     "د",
+     "ب",
+     "گ"
+    ],
+    "targets": [
+     "باد",
+     "بید",
+     "دیر",
+     "دریا",
+     "بادگیر"
+    ],
+    "bonus": [
+     "ابر",
+     "بار",
+     "برگ",
+     "دار",
+     "گرد",
+     "یار",
+     "یاد",
+     "دیگ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 364,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ محله‌ی قدیم",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کمند",
+      "clue": "طناب جنگی گره‌دار",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "بالکن",
+      "clue": "تراس کوچک خانه",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "سنجاب",
+      "clue": "جانور کوچک دم‌پرپشت که فندق جمع می‌کند",
+      "dir": "across",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "کیوان",
+      "clue": "سیاره‌ی حلقه‌دار",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 365,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ا",
+     "ر",
+     "ش",
+     "ی"
+    ],
+    "targets": [
+     "راز",
+     "ریز",
+     "زار",
+     "یار",
+     "شیراز"
+    ],
+    "bonus": [
+     "ریش",
+     "زیر",
+     "شیر"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 366,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ چهارراه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«خط نورانی گذرا در آسمان شب» — کدام واژه است؟",
+    "answers": [
+     "شهاب"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ش» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 367,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های پارک مرکزی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "چ",
+     "ر",
+     "و",
+     "ه",
+     "خ",
+     "د"
+    ],
+    "targets": [
+     "خرد",
+     "دره",
+     "دور",
+     "رود",
+     "دوچرخه"
+    ],
+    "bonus": [
+     "چرخ",
+     "خود"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 368,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ چهارراه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "زعفران",
+      "clue": "ادویه‌ی گران و سرخ‌رنگ",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "خیام",
+      "clue": "سراینده‌ی رباعی‌های مشهور",
+      "dir": "down",
+      "row": 4,
+      "col": 2
+     },
+     {
+      "answer": "فریدون",
+      "clue": "شاه پیروز بر ضحاک",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     },
+     {
+      "answer": "نیمرو",
+      "clue": "تخم‌مرغ سرخ‌شده",
+      "dir": "across",
+      "row": 7,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 369,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های میدان نقش",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "ز",
+     "ا",
+     "پ",
+     "ن",
+     "ل",
+     "و"
+    ],
+    "targets": [
+     "پول",
+     "هوا",
+     "لانه",
+     "نهال",
+     "پهلوان"
+    ],
+    "bonus": [
+     "زانو",
+     "ناز",
+     "وزن",
+     "هلو",
+     "پلو",
+     "پله",
+     "نوه",
+     "زال",
+     "وزنه"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 370,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ر",
+     "ب",
+     "ل",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "ابر",
+     "باد",
+     "بار",
+     "دار",
+     "برادر"
+    ],
+    "bonus": [
+     "بال"
+    ],
+    "decoyIdx": [
+     3
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "ماهی‌ای که از او می‌ترسند و دندان‌های تیز دارد.",
+    "answers": [
+     "کوسه"
+    ],
+    "hint": "در اقیانوس می‌گردد."
+   }
+  ]
+ },
+ {
+  "id": 371,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های برج ساعت",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "و",
+     "ر",
+     "م",
+     "ی",
+     "ز"
+    ],
+    "targets": [
+     "زمین",
+     "نیرو",
+     "وزیر",
+     "نیمرو",
+     "نیمروز"
+    ],
+    "bonus": [
+     "روز",
+     "روی",
+     "ریز",
+     "زیر",
+     "مرز",
+     "موز",
+     "میز",
+     "نور",
+     "نیم",
+     "وزن"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 372,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "پیتزا",
+      "clue": "غذای گرد ایتالیایی با پنیر",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "زال",
+      "clue": "پدر رستم",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "هواپیما",
+      "clue": "پرنده‌ی فلزی مسافربر",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "باتلاق",
+      "clue": "زمین گل‌آلود و پر آب",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 373,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "س",
+     "د",
+     "ت",
+     "ا",
+     "ن"
+    ],
+    "targets": [
+     "تاس",
+     "داس",
+     "دانا",
+     "استاد",
+     "داستان"
+    ],
+    "bonus": [
+     "دست"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 374,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ ایستگاه قدیمی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: وسیله‌ی نواختن.",
+    "answers": [
+     "ساز"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «س» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 375,
+  "land": 3,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در کتابخانه‌ی شهر",
+  "timeLimit": 450,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ب",
+     "ر",
+     "ا",
+     "گ",
+     "ز"
+    ],
+    "targets": [
+     "بازی",
+     "بزرگ",
+     "زیبا",
+     "گراز",
+     "بازیگر"
+    ],
+    "bonus": [
+     "ابر",
+     "بار",
+     "باز",
+     "برگ",
+     "راز",
+     "ریز",
+     "زار",
+     "زیر",
+     "گاز",
+     "یار"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "دنباله‌دار",
+      "clue": "جرم یخی با دُمی درخشان",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "قطب‌نما",
+      "clue": "جهت را نشان می‌دهد",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "نعلبکی",
+      "clue": "زیر فنجان می‌گذارند",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     },
+     {
+      "answer": "منار",
+      "clue": "برج باریک مسجد",
+      "dir": "across",
+      "row": 7,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 376,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ پارک مرکزی",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "مشتری",
+      "clue": "بزرگ‌ترین سیاره",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "ملوان",
+      "clue": "کارکن کشتی",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "ران",
+      "clue": "بخش بالای زانو",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "خنده",
+      "clue": "نشانه‌ی شادی",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 377,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های سایه‌ی برج",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "د",
+     "ح",
+     "و",
+     "ا",
+     "م",
+     "ن"
+    ],
+    "targets": [
+     "داد",
+     "دود",
+     "دامن",
+     "مداد",
+     "دماوند"
+    ],
+    "bonus": [
+     "دام",
+     "نام",
+     "نود",
+     "دما"
+    ],
+    "decoyIdx": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": 378,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ پارک مرکزی",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "طناب جنگی گره‌دار. این چیست؟",
+    "answers": [
+     "کمند"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ک» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 379,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "گ",
+     "ا",
+     "و",
+     "ر"
+    ],
+    "targets": [
+     "ران",
+     "رنگ",
+     "گاو",
+     "نور",
+     "انگور"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 380,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ سایه‌ی برج",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ک",
+     "ا",
+     "ر",
+     "آ",
+     "م"
+    ],
+    "targets": [
+     "کمر",
+     "مار",
+     "یار",
+     "آرام",
+     "آمریکا"
+    ],
+    "bonus": [
+     "رام",
+     "کار",
+     "کرم"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "سرما",
+      "clue": "زمستان با خود می‌آورد",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "شلوار",
+      "clue": "پوشش پاها",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "غزال",
+      "clue": "جانور ظریف و چابک",
+      "dir": "down",
+      "row": 1,
+      "col": 8
+     },
+     {
+      "answer": "اسفناج",
+      "clue": "سبزی تیره‌ی پرآهن",
+      "dir": "across",
+      "row": 3,
+      "col": 4
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "خانه‌اش را همیشه با خود می‌برد و آهسته می‌رود؛ در قصه از خرگوش پیش افتاد.",
+    "answers": [
+     "لاک‌پشت"
+    ],
+    "hint": "قصه‌ی خرگوش و ..."
+   }
+  ]
+ },
+ {
+  "id": 381,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های میدان بزرگ",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "ط",
+     "ن",
+     "ت",
+     "ی",
+     "س"
+    ],
+    "targets": [
+     "بیت",
+     "سیب",
+     "بیست",
+     "تنیس",
+     "بستنی"
+    ],
+    "bonus": [],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 382,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "چیستانِ میدان نقش",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«ظرف بزرگ پخت» — کدام واژه است؟",
+    "answers": [
+     "دیگ"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «د» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 383,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های تابلوی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ز",
+     "ب",
+     "ا",
+     "ل"
+    ],
+    "targets": [
+     "ابر",
+     "بار",
+     "باز",
+     "راز",
+     "البرز"
+    ],
+    "bonus": [
+     "بال",
+     "زار",
+     "زال"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "جدولِ میدان نقش",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "جاده",
+      "clue": "راه ماشین‌ها",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "همراه",
+      "clue": "گوشی دستی",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "عطار",
+      "clue": "سراینده‌ی منطق‌الطیر",
+      "dir": "down",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "طوفان",
+      "clue": "باد سخت و ویرانگر",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 385,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های کتابخانه‌ی شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ی",
+     "ی",
+     "ا",
+     "م",
+     "پ"
+    ],
+    "targets": [
+     "دام",
+     "امید",
+     "پیام",
+     "دایی",
+     "دمپایی"
+    ],
+    "bonus": [
+     "یاد",
+     "دما"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 386,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "معمای برج ساعت",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: غذای سرخ‌شده‌ی گوشت و سیب‌زمینی.",
+    "answers": [
+     "کتلت"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ک» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 387,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های بندر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ب",
+     "ا",
+     "ه",
+     "ر"
+    ],
+    "targets": [
+     "ابر",
+     "بره",
+     "سرب",
+     "بهار",
+     "سهراب"
+    ],
+    "bonus": [
+     "اسب",
+     "بار",
+     "راه",
+     "اره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "تقاطعِ برج ساعت",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "نقاش",
+      "clue": "بوم را رنگ می‌کند",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "چای",
+      "clue": "نوشیدنی گرم و دم‌کرده",
+      "dir": "down",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "ایتالیا",
+      "clue": "کشوری چکمه‌ای شکل",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "تلفن",
+      "clue": "برای صحبت از راه دور",
+      "dir": "down",
+      "row": 2,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 389,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های کوچه‌ی کتاب‌فروشان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "گ",
+     "ه",
+     "ن",
+     "ل",
+     "خ"
+    ],
+    "targets": [
+     "خاله",
+     "خانه",
+     "لانه",
+     "نهال",
+     "گلخانه"
+    ],
+    "bonus": [
+     "نخل"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 390,
+  "land": 3,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ گذرگاه خشتی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ر",
+     "ش",
+     "ت",
+     "م"
+    ],
+    "targets": [
+     "تیر",
+     "تیم",
+     "شتر",
+     "متر",
+     "مشتری"
+    ],
+    "bonus": [
+     "ریش",
+     "شیر",
+     "میش",
+     "رشت"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "شب بیدار است و روز می‌خوابد؛ در قصه‌ها نماد دانایی است.",
+    "answers": [
+     "جغد"
+    ],
+    "hint": "چشم‌های گرد درشت دارد."
+   }
+  ]
+ },
+ {
+  "id": 391,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های ردیف دکان‌ها",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "خ",
+     "و",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "خار",
+     "خاک",
+     "کاخ",
+     "کار",
+     "خوراک"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 392,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "تقاطعِ کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "ساعت‌شنی",
+      "clue": "زمان را با ریزش دانه‌ها نشان می‌دهد",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "شنا",
+      "clue": "ورزش آب",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "سپر",
+      "clue": "محافظ جنگجو",
+      "dir": "down",
+      "row": 0,
+      "col": 9
+     },
+     {
+      "answer": "اردشیر",
+      "clue": "نام چند شاه ایرانی",
+      "dir": "across",
+      "row": 2,
+      "col": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های شب چراغان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ر",
+     "د",
+     "ل",
+     "آ",
+     "و"
+    ],
+    "targets": [
+     "دور",
+     "زرد",
+     "زود",
+     "آرزو",
+     "زردآلو"
+    ],
+    "bonus": [
+     "آرد",
+     "رود",
+     "روز"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 394,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "معمای کافه‌ی جدول‌نویس",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "میوه‌ی کوچک سرخ یا سفید شاه‌توت. این چیست؟",
+    "answers": [
+     "توت"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ت» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 395,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های کوی هنرمندان",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "د",
+     "ر",
+     "ا",
+     "ر",
+     "ط"
+    ],
+    "targets": [
+     "ابر",
+     "باد",
+     "بار",
+     "دار",
+     "برادر"
+    ],
+    "bonus": [],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 396,
+  "land": 3,
+  "kind": "crossword",
+  "difficulty": "hard",
+  "title": "تقاطعِ سایه‌ی برج",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "ایوان",
+      "clue": "فضای سرپوشیده با یک سمت باز",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "نپتون",
+      "clue": "دورترین سیاره",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "اینترنت",
+      "clue": "شبکه‌ی جهانی ارتباط",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     },
+     {
+      "answer": "نیزه",
+      "clue": "چوب بلند نوک‌دار",
+      "dir": "down",
+      "row": 4,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 397,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های بام شهر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ک",
+     "م",
+     "چ",
+     "ا",
+     "ن",
+     "ه"
+    ],
+    "targets": [
+     "چانه",
+     "چکمه",
+     "کمان",
+     "نامه",
+     "کمانچه"
+    ],
+    "bonus": [
+     "جان",
+     "جام",
+     "چاه",
+     "چمن",
+     "کاه",
+     "کاج",
+     "ماه",
+     "نام",
+     "نمک"
+    ],
+    "decoyIdx": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": 398,
+  "land": 3,
+  "kind": "riddle",
+  "difficulty": "hard",
+  "title": "معمای سایه‌ی برج",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "با تراشیدنش کوتاه می‌شود، با پاک‌کن اشتباهش را درست می‌کنند.",
+    "answers": [
+     "مداد"
+    ],
+    "hint": "در کلاس نقاشی لازم است."
+   }
+  ]
+ },
+ {
+  "id": 399,
+  "land": 3,
+  "kind": "letters",
+  "difficulty": "hard",
+  "title": "برگ‌های دروازه‌ی شرقی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "خ",
+     "د",
+     "ی",
+     "و",
+     "ن",
+     "چ"
+    ],
+    "targets": [
+     "خود",
+     "خون",
+     "نود",
+     "نخود",
+     "نخودچی"
+    ],
+    "bonus": [
+     "چین"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 400,
+  "land": 3,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "سالار شهر جدول‌ها",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ش",
+     "ر",
+     "ا",
+     "د",
+     "خ",
+     "ز",
+     "و"
+    ],
+    "targets": [
+     "شادی",
+     "شوید",
+     "دیوار",
+     "رادیو",
+     "داریوش"
+    ],
+    "bonus": [
+     "خار",
+     "خرد",
+     "خود",
+     "خورشید",
+     "خیار",
+     "دار",
+     "دور",
+     "دیر",
+     "دارو",
+     "دریا",
+     "راز",
+     "رود",
+     "روز",
+     "روش"
+    ],
+    "decoyIdx": [
+     5,
+     6
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "یاس",
+      "clue": "گل سپید و خوش‌بو",
+      "dir": "across",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "اسب",
+      "clue": "چهارپایی که می‌تازد",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "شهر",
+      "clue": "آبادی بزرگ",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "آهن",
+      "clue": "فلز سخت و مغناطیسی",
+      "dir": "down",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "همبرگر",
+      "clue": "ساندویچ گوشتی گرد",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«برای کندن خاک» — کدام واژه است؟",
+    "answers": [
+     "بیل"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ب» آغاز می‌شود."
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: ابزار درو.",
+    "answers": [
+     "داس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «د» آغاز می‌شود."
+   }
+  ]
+ }
+]

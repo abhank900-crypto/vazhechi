@@ -1,0 +1,16 @@
+{
+  "name": "vazhechi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "واژه‌چی | VAZHECHI — بازی فکری و کلمه‌ای فارسی",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings server/index.js",
+    "build:stages": "node tools/build-stages.mjs",
+    "build:lands": "node tools/build-lands.mjs",
+    "validate": "node tools/validate-stages.mjs",
+    "test": "node --no-warnings --test --test-timeout=60000 tests/*.test.js"
+  }
+}

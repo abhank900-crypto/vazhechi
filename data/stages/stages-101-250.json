@@ -1,0 +1,5175 @@
+[
+ {
+  "id": 101,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "پ",
+     "ر",
+     "م",
+     "ی",
+     "د"
+    ],
+    "targets": [
+     "پیر",
+     "مرد",
+     "مدیر",
+     "پیرمرد"
+    ],
+    "bonus": [
+     "پدر",
+     "دیر"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "سرش را که تراشی بنویسد، نوکش که بشکند دیگر نمی‌نویسد.",
+    "answers": [
+     "قلم"
+    ],
+    "hint": "در کیف مدرسه‌ات هست."
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ل",
+     "س",
+     "ت",
+     "ن",
+     "گ"
+    ],
+    "targets": [
+     "تاس",
+     "سال",
+     "سالن",
+     "گلستان"
+    ],
+    "bonus": [
+     "سنگ",
+     "نسل"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "قمری",
+      "clue": "کبوتری خوش‌آواز",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "فرمانده",
+      "clue": "رهبر لشکر",
+      "dir": "across",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "answer": "سوسیس",
+      "clue": "خوراک گوشتی استوانه‌ای",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "سیل",
+      "clue": "طغیان آب رودخانه",
+      "dir": "down",
+      "row": 3,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "ک",
+     "ز",
+     "ر",
+     "ت",
+     "خ",
+     "ا"
+    ],
+    "targets": [
+     "تار",
+     "رشت",
+     "شتر",
+     "کشتزار"
+    ],
+    "bonus": [
+     "خار",
+     "خاک",
+     "راز",
+     "زار",
+     "شکر",
+     "شاخ",
+     "کار",
+     "خزر",
+     "کاخ"
+    ],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "صد سال. این چیست؟",
+    "answers": [
+     "قرن"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ق» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ب",
+     "ر",
+     "ا",
+     "ر"
+    ],
+    "targets": [
+     "ابر",
+     "باد",
+     "دار",
+     "برادر"
+    ],
+    "bonus": [
+     "بار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "فرودگاه",
+      "clue": "جای نشستن هواپیما",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "گلستان",
+      "clue": "کتاب معروف سعدی",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "قهرمان",
+      "clue": "برنده‌ی بزرگ",
+      "dir": "down",
+      "row": 3,
+      "col": 6
+     },
+     {
+      "answer": "فضانورد",
+      "clue": "کسی که به فضا می‌رود",
+      "dir": "across",
+      "row": 5,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "د",
+     "ر",
+     "ی",
+     "ز"
+    ],
+    "targets": [
+     "دیر",
+     "رود",
+     "وزیر",
+     "دیروز"
+    ],
+    "bonus": [
+     "دور",
+     "روز",
+     "روی",
+     "ریز",
+     "زرد",
+     "زود",
+     "زیر",
+     "یزد"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت کهن",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ت",
+     "ن",
+     "ه",
+     "ر"
+    ],
+    "targets": [
+     "ران",
+     "راه",
+     "ترانه",
+     "تهران"
+    ],
+    "bonus": [
+     "تار",
+     "هنر",
+     "تره",
+     "اره"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«مرکز گیلان» — کدام واژه است؟",
+    "answers": [
+     "رشت"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ر» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ی",
+     "ه",
+     "ر",
+     "س",
+     "خ"
+    ],
+    "targets": [
+     "ساری",
+     "سایه",
+     "سیاه",
+     "سیاره"
+    ],
+    "bonus": [
+     "خار",
+     "خرس",
+     "خیس",
+     "خیار",
+     "راه",
+     "سرخ",
+     "سیر",
+     "یار",
+     "یاس",
+     "اره",
+     "ریه"
+    ],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "اسپانیا",
+      "clue": "کشور مادرید",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "قیمه",
+      "clue": "خورشی با لپه و گوشت",
+      "dir": "down",
+      "row": 5,
+      "col": 4
+     },
+     {
+      "answer": "تاکسی",
+      "clue": "خودرو کرایه‌ای",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     },
+     {
+      "answer": "کبک",
+      "clue": "پرنده‌ی کوهستانی خوش‌خرام",
+      "dir": "down",
+      "row": 6,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "پ",
+     "ش",
+     "ا",
+     "ن",
+     "ه"
+    ],
+    "targets": [
+     "شاه",
+     "شنا",
+     "شانه",
+     "پاشنه"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "بی‌آنکه پا داشته باشد راه می‌رود و بی‌آنکه زبان داشته باشد می‌گوید چه وقت است.",
+    "answers": [
+     "ساعت"
+    ],
+    "hint": "روی مچ یا دیوار می‌بینی‌اش."
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ز",
+     "ر",
+     "ن",
+     "ب"
+    ],
+    "targets": [
+     "روز",
+     "نور",
+     "وزن",
+     "زنبور"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کرگدن",
+      "clue": "جانور با شاخ روی بینی",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "دوربین",
+      "clue": "عکس می‌گیرد",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "گردن",
+      "clue": "سر را به تن پیوند می‌دهد",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "کتابخانه",
+      "clue": "جای نگه‌داری کتاب‌ها",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ن",
+     "و",
+     "ن",
+     "ر"
+    ],
+    "targets": [
+     "ران",
+     "نان",
+     "نور",
+     "نارون"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: تصویر ثبت‌شده.",
+    "answers": [
+     "عکس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ع» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "م",
+     "ن",
+     "ا",
+     "س",
+     "ج"
+    ],
+    "targets": [
+     "جام",
+     "دامن",
+     "مسجد",
+     "دماسنج"
+    ],
+    "bonus": [
+     "جان",
+     "دام",
+     "نام",
+     "داس",
+     "دما"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ پناهگاه آهو",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ن",
+     "ا",
+     "ا",
+     "ز",
+     "ر"
+    ],
+    "targets": [
+     "ران",
+     "یار",
+     "انار",
+     "ایران"
+    ],
+    "bonus": [
+     "راز",
+     "ریز",
+     "زار",
+     "زیر",
+     "ناز"
+    ],
+    "decoyIdx": [
+     4
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "خیابان",
+      "clue": "راه پهن شهر",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "تپه",
+      "clue": "برآمدگی کوچک زمین",
+      "dir": "down",
+      "row": 1,
+      "col": 6
+     },
+     {
+      "answer": "اروپا",
+      "clue": "قاره‌ی پاریس و رم",
+      "dir": "across",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "شبانه‌روز",
+      "clue": "بیست‌وچهار ساعت",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "جای برآمدن خورشید. این چیست؟",
+    "answers": [
+     "شرق"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ش» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "و",
+     "ا",
+     "ز",
+     "ر"
+    ],
+    "targets": [
+     "رام",
+     "مرز",
+     "موز",
+     "امروز"
+    ],
+    "bonus": [
+     "راز",
+     "روز",
+     "زار",
+     "مار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "دندان دارد ولی نمی‌خورد؛ قفل‌ها را با او باز می‌کنند.",
+    "answers": [
+     "کلید"
+    ],
+    "hint": "به در خانه مربوط است."
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ر",
+     "ن",
+     "و",
+     "پ",
+     "ه"
+    ],
+    "targets": [
+     "اره",
+     "نور",
+     "نوه",
+     "پروانه"
+    ],
+    "bonus": [
+     "راه",
+     "هوا",
+     "هنر",
+     "ران"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "عسل",
+      "clue": "شیره‌ی شیرین زنبور",
+      "dir": "across",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "علوم",
+      "clue": "درس طبیعت و آزمایش",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "فروردین",
+      "clue": "نخستین ماه سال",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "خواهر",
+      "clue": "دختری که با ما هم‌خون است",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "land": 2,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در راه باریک",
+  "timeLimit": 420,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ن",
+     "د",
+     "ب",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "دار",
+     "نان",
+     "بندر",
+     "نردبان"
+    ],
+    "bonus": [
+     "ابر",
+     "باد",
+     "بار",
+     "نرد",
+     "ران",
+     "بنا"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کشتزار",
+      "clue": "زمین زراعت",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "تابه",
+      "clue": "ظرف گرد تخت برای سرخ کردن",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "فلز",
+      "clue": "ماده‌ی براق و رسانا",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "پیرمرد",
+      "clue": "مرد سالخورده",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«زمین هموار و گسترده» — کدام واژه است؟",
+    "answers": [
+     "دشت"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «د» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ر",
+     "و",
+     "ا",
+     "د"
+    ],
+    "targets": [
+     "نور",
+     "دارو",
+     "داور",
+     "دوران"
+    ],
+    "bonus": [
+     "دار",
+     "دور",
+     "رود",
+     "نرد",
+     "نود",
+     "ران"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "شیرینی",
+      "clue": "خوراک خوش‌مزه‌ی عید",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "پاسارگاد",
+      "clue": "آرامگاه کوروش",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "ادبیات",
+      "clue": "درس شعر و نثر",
+      "dir": "down",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "کفتار",
+      "clue": "جانور لاشه‌خوار",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "ت",
+     "و",
+     "ب",
+     "و",
+     "ا"
+    ],
+    "targets": [
+     "اسب",
+     "تاب",
+     "تاس",
+     "اتوبوس"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ بیشه‌ی نی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "س",
+     "و",
+     "م",
+     "ر"
+    ],
+    "targets": [
+     "رام",
+     "سرما",
+     "سوار",
+     "سماور"
+    ],
+    "bonus": [
+     "مار",
+     "سرو"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: فلز گران‌بهای زرد.",
+    "answers": [
+     "طلا"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ط» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ن",
+     "ه",
+     "پ",
+     "ل",
+     "ا"
+    ],
+    "targets": [
+     "پله",
+     "لانه",
+     "نهال",
+     "پهلوان"
+    ],
+    "bonus": [
+     "پول",
+     "هوا",
+     "هلو",
+     "پلو",
+     "نوه"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "مهر",
+      "clue": "ماه آغاز مدرسه",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "رنده",
+      "clue": "برای ریز کردن پنیر یا هویج",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "داروساز",
+      "clue": "دارو آماده می‌کند",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "مژه",
+      "clue": "موهای کوتاه دور چشم",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ز",
+     "ر",
+     "و",
+     "ه",
+     "ا"
+    ],
+    "targets": [
+     "دارو",
+     "داور",
+     "هزار",
+     "دروازه"
+    ],
+    "bonus": [
+     "دار",
+     "دور",
+     "راه",
+     "راز",
+     "رود",
+     "روز",
+     "زار",
+     "زرد",
+     "زود",
+     "هوا",
+     "دره",
+     "اره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "دو ساحل را به هم می‌رساند ولی خودش هیچ‌جا نمی‌رود.",
+    "answers": [
+     "پل"
+    ],
+    "hint": "روی رود ساخته می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ب",
+     "ت",
+     "ل",
+     "ق",
+     "ا"
+    ],
+    "targets": [
+     "قاب",
+     "اتاق",
+     "بالا",
+     "باتلاق"
+    ],
+    "bonus": [
+     "بال",
+     "تاب",
+     "قلب"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "پهلوان",
+      "clue": "دلاور و نیرومند",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "لاله",
+      "clue": "گل جام‌مانند بهاری",
+      "dir": "down",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "فانوس",
+      "clue": "چراغ دستی",
+      "dir": "across",
+      "row": 3,
+      "col": 2
+     },
+     {
+      "answer": "نامه",
+      "clue": "نوشته‌ی پستی",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "س",
+     "گ",
+     "ر",
+     "ز"
+    ],
+    "targets": [
+     "راز",
+     "ساز",
+     "گراز",
+     "زاگرس"
+    ],
+    "bonus": [
+     "زار",
+     "گاز"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "درخت خرما. این چیست؟",
+    "answers": [
+     "نخل"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ن» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ر",
+     "ن",
+     "ب",
+     "ا"
+    ],
+    "targets": [
+     "بنا",
+     "ران",
+     "انار",
+     "باران"
+    ],
+    "bonus": [
+     "ابر",
+     "بار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت‌های صنوبر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ف",
+     "ب",
+     "ر",
+     "ه",
+     "و"
+    ],
+    "targets": [
+     "اره",
+     "ابرو",
+     "بهار",
+     "روباه"
+    ],
+    "bonus": [
+     "ابر",
+     "بار",
+     "برف",
+     "راه",
+     "هوا",
+     "بره"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "بنفشه",
+      "clue": "گل کوچک و خوش‌بوی بهاری",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "نقش‌رستم",
+      "clue": "آرامگاه شاهان هخامنشی",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "موشک",
+      "clue": "وسیله‌ی پرتاب به فضا",
+      "dir": "down",
+      "row": 3,
+      "col": 6
+     },
+     {
+      "answer": "لواش",
+      "clue": "نان نازک و بزرگ",
+      "dir": "across",
+      "row": 5,
+      "col": 3
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«جای فرو رفتن خورشید» — کدام واژه است؟",
+    "answers": [
+     "غرب"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «غ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ا",
+     "ت",
+     "گ",
+     "ر"
+    ],
+    "targets": [
+     "تار",
+     "تیر",
+     "یار",
+     "گیتار"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "ماهی در آن می‌زید ولی تشنه است؛ آب دارد ولی نمی‌شود نوشید.",
+    "answers": [
+     "دریا"
+    ],
+    "hint": "شور است و بی‌انتها."
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ا",
+     "ر",
+     "ف",
+     "ه"
+    ],
+    "targets": [
+     "راه",
+     "زار",
+     "هزار",
+     "زرافه"
+    ],
+    "bonus": [
+     "راز",
+     "اره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "ملخ",
+      "clue": "حشره‌ی جهنده‌ی سبز",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "نمک",
+      "clue": "ماده‌ی شور سفره",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "گریه",
+      "clue": "اشک ریختن",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     },
+     {
+      "answer": "خودکار",
+      "clue": "قلم جوهری",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ز",
+     "ا",
+     "ل",
+     "ی",
+     "ب"
+    ],
+    "targets": [
+     "بازو",
+     "زیبا",
+     "لوبیا",
+     "زولبیا"
+    ],
+    "bonus": [
+     "باز",
+     "بال",
+     "بوی",
+     "بازی",
+     "بیل",
+     "زال"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: غذای برنج.",
+    "answers": [
+     "پلو"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «پ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ز",
+     "و",
+     "ک",
+     "ی",
+     "ر"
+    ],
+    "targets": [
+     "دیر",
+     "روز",
+     "وزیر",
+     "دیروز"
+    ],
+    "bonus": [
+     "دور",
+     "رود",
+     "روی",
+     "ریز",
+     "زرد",
+     "زود",
+     "زیر",
+     "کدو",
+     "یزد",
+     "کویر",
+     "رودکی"
+    ],
+    "decoyIdx": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "فیل",
+      "clue": "جانور خرطوم‌دار غول‌پیکر",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "قاب",
+      "clue": "دور عکس",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "پیراهن",
+      "clue": "پوشش بالاتنه",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "نان",
+      "clue": "خوراک اصلی سفره",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "خ",
+     "ن",
+     "ب",
+     "ا",
+     "ل"
+    ],
+    "targets": [
+     "بال",
+     "بنا",
+     "نخل",
+     "خلبان"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "land": 2,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "نگهبان جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ا",
+     "غ",
+     "ج",
+     "ر",
+     "ف",
+     "ل",
+     "ی",
+     "ط"
+    ],
+    "targets": [
+     "جای",
+     "غار",
+     "یار",
+     "ایرج",
+     "جغرافیا"
+    ],
+    "bonus": [
+     "طلا",
+     "فیل",
+     "الاغ"
+    ],
+    "decoyIdx": [
+     6,
+     8
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "امروز",
+      "clue": "همین روز",
+      "dir": "down",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "ریاضی",
+      "clue": "دانش اعداد",
+      "dir": "down",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "ساق",
+      "clue": "بخش پایین زانو",
+      "dir": "down",
+      "row": 2,
+      "col": 5
+     },
+     {
+      "answer": "دومیدانی",
+      "clue": "دویدن و پریدن و پرتاب",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     },
+     {
+      "answer": "سیمرغ",
+      "clue": "پرنده‌ی افسانه‌ای شاهنامه",
+      "dir": "across",
+      "row": 6,
+      "col": 2
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "فرزند گوسفند. این چیست؟",
+    "answers": [
+     "بره"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ب» آغاز می‌شود."
+   },
+   {
+    "type": "riddle",
+    "question": "از آسمان می‌آید و بی‌دست گل‌ها را آب می‌دهد.",
+    "answers": [
+     "باران"
+    ],
+    "hint": "گاهی همراه رعد و برق است."
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "و",
+     "ر",
+     "د",
+     "ی"
+    ],
+    "targets": [
+     "داور",
+     "دریا",
+     "دیوار",
+     "رادیو"
+    ],
+    "bonus": [
+     "دار",
+     "دور",
+     "دیر",
+     "دارو",
+     "رود",
+     "روی",
+     "یار",
+     "یاد"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "خرگوش",
+      "clue": "جانور گوش‌دراز و جهنده",
+      "dir": "across",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "خرم‌آباد",
+      "clue": "مرکز لرستان",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "مولوی",
+      "clue": "شاعر مثنوی معنوی",
+      "dir": "across",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "answer": "شمع‌دان",
+      "clue": "پایه‌ی شمع",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ر",
+     "د",
+     "خ",
+     "ا"
+    ],
+    "targets": [
+     "خار",
+     "خرد",
+     "درد",
+     "خرداد"
+    ],
+    "bonus": [
+     "دار",
+     "داد"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«سرخی آسمان هنگام غروب» — کدام واژه است؟",
+    "answers": [
+     "شفق"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ش» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ن",
+     "د",
+     "ش",
+     "ا",
+     "ج"
+    ],
+    "targets": [
+     "جان",
+     "جوان",
+     "دانش",
+     "دانشجو"
+    ],
+    "bonus": [
+     "جشن",
+     "شنا",
+     "شاد",
+     "نود"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "میدان",
+      "clue": "فضای باز گرد شهر",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "روسری",
+      "clue": "پارچه‌ی روی سر",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "غرب",
+      "clue": "جای فرو رفتن خورشید",
+      "dir": "down",
+      "row": 3,
+      "col": 2
+     },
+     {
+      "answer": "ترانه",
+      "clue": "آهنگ با کلام",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "حروفِ دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ر",
+     "د",
+     "ش",
+     "ا",
+     "ر"
+    ],
+    "targets": [
+     "دیر",
+     "دریا",
+     "شادی",
+     "اردشیر"
+    ],
+    "bonus": [
+     "دار",
+     "ریش",
+     "شیر",
+     "شاد",
+     "یار",
+     "یاد"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: پهنه‌ی بی‌انتهای بالای زمین.",
+    "answers": [
+     "فضا"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ف» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "گ",
+     "د",
+     "ر",
+     "ن"
+    ],
+    "targets": [
+     "گرد",
+     "نرد",
+     "گردن",
+     "کرگدن"
+    ],
+    "bonus": [
+     "رنگ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت کهن",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ک",
+     "ش",
+     "و",
+     "و"
+    ],
+    "targets": [
+     "روش",
+     "شکر",
+     "کشور",
+     "کوروش"
+    ],
+    "bonus": []
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "زیردریایی",
+      "clue": "کشتی زیر آب",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "پروانه",
+      "clue": "حشره‌ی بال‌رنگی",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "هدهد",
+      "clue": "پرنده‌ی تاج‌دار قصه‌ی سلیمان",
+      "dir": "down",
+      "row": 2,
+      "col": 7
+     },
+     {
+      "answer": "چوپان",
+      "clue": "گله را می‌چراند",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "هزار چراغ کوچک شب را روشن می‌کنند، با طلوع آفتاب از نظر پنهان می‌شوند.",
+    "answers": [
+     "ستاره"
+    ],
+    "hint": "با تلسکوپ بهتر دیده می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ی",
+     "م",
+     "ن",
+     "ج",
+     "ا"
+    ],
+    "targets": [
+     "جان",
+     "یار",
+     "ایرج",
+     "انجیر"
+    ],
+    "bonus": [
+     "جام",
+     "جای",
+     "رام",
+     "مار",
+     "نام",
+     "نیم",
+     "رمان",
+     "ران",
+     "منار"
+    ],
+    "decoyIdx": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "جانور درشت و پشمالوی زمستان‌خواب. این چیست؟",
+    "answers": [
+     "خرس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «خ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "چ",
+     "ا",
+     "ر",
+     "ک",
+     "ش"
+    ],
+    "targets": [
+     "چای",
+     "چکش",
+     "کاشی",
+     "شکارچی"
+    ],
+    "bonus": [
+     "ریش",
+     "شیر",
+     "شکر",
+     "کار",
+     "یار",
+     "کیش"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "برزیل",
+      "clue": "سرزمین فوتبال و آمازون",
+      "dir": "across",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "برادر",
+      "clue": "پسری که با ما هم‌پدر و هم‌مادر است",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "کراوات",
+      "clue": "گره‌ی مردانه‌ی دور گردن",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "خرداد",
+      "clue": "ماه سوم سال",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ق",
+     "ن",
+     "ی",
+     "ش",
+     "ا"
+    ],
+    "targets": [
+     "شنا",
+     "نقش",
+     "نقاش",
+     "نقاشی"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«جانور خوش‌چشم دشت» — کدام واژه است؟",
+    "answers": [
+     "آهو"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «آ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ا",
+     "م",
+     "ل",
+     "و",
+     "ش"
+    ],
+    "targets": [
+     "روش",
+     "شال",
+     "لواش",
+     "شلوار"
+    ],
+    "bonus": [
+     "رام",
+     "شام",
+     "مار",
+     "موش",
+     "شمال"
+    ],
+    "decoyIdx": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "گرانش",
+      "clue": "نیروی کشش زمین",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "مهندس",
+      "clue": "طراح و سازنده‌ی ساختمان و ماشین",
+      "dir": "down",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "آهن‌ربا",
+      "clue": "فلز جذب‌کننده‌ی آهن",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     },
+     {
+      "answer": "نان‌برنجی",
+      "clue": "شیرینی خوش‌بوی کرمانشاهی",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "م",
+     "ش",
+     "ن",
+     "ا",
+     "ب"
+    ],
+    "targets": [
+     "شام",
+     "شنا",
+     "ماشین",
+     "نمایش"
+    ],
+    "bonus": [
+     "بام",
+     "شیب",
+     "نام",
+     "نیم",
+     "شبنم",
+     "میش",
+     "بنا"
+    ],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ پناهگاه آهو",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "ت",
+     "و",
+     "ه",
+     "ا"
+    ],
+    "targets": [
+     "کوه",
+     "کاوه",
+     "کاهو",
+     "کوتاه"
+    ],
+    "bonus": [
+     "تکه",
+     "کاه",
+     "هوا"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "ریشه در خاک دارد و سر به آسمان؛ در پاییز لباسش را عوض می‌کند.",
+    "answers": [
+     "درخت"
+    ],
+    "hint": "میوه می‌دهد و سایه می‌افکند."
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "ا",
+     "و",
+     "د",
+     "خ",
+     "ر"
+    ],
+    "targets": [
+     "داور",
+     "کارد",
+     "خوراک",
+     "خودکار"
+    ],
+    "bonus": [
+     "اردک",
+     "خار",
+     "خاک",
+     "خرد",
+     "خود",
+     "دار",
+     "دور",
+     "دارو",
+     "رود",
+     "کار",
+     "کدو",
+     "کاخ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "قاطر",
+      "clue": "فرزند اسب و الاغ",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "رنگ",
+      "clue": "سبز و سرخ و آبی",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "کارون",
+      "clue": "پرآب‌ترین رود ایران",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "گل‌سرخ",
+      "clue": "گل خاردار و معطر",
+      "dir": "across",
+      "row": 2,
+      "col": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ن",
+     "ا",
+     "ن",
+     "ز"
+    ],
+    "targets": [
+     "جان",
+     "ناز",
+     "نان",
+     "زنجان"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: ورزش آب.",
+    "answers": [
+     "شنا"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ش» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "land": 2,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در بوته‌ی تمشک",
+  "timeLimit": 420,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "م",
+     "ت",
+     "ه",
+     "ب"
+    ],
+    "targets": [
+     "اتم",
+     "ماه",
+     "تابه",
+     "مهتاب"
+    ],
+    "bonus": [
+     "بام",
+     "تاب"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کشمش",
+      "clue": "انگور خشک",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "قرمه‌سبزی",
+      "clue": "خورش سبزی و لوبیا",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "قطار",
+      "clue": "واگن‌های ریلی",
+      "dir": "down",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "مهربانی",
+      "clue": "نیکی و دلسوزی",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "زاینده‌رود",
+      "clue": "رودی که از اصفهان می‌گذرد",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "آناناس",
+      "clue": "میوه‌ی گرمسیری با تاجی از برگ",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "زنبور",
+      "clue": "حشره‌ای که عسل می‌سازد",
+      "dir": "across",
+      "row": 3,
+      "col": 1
+     },
+     {
+      "answer": "عمو",
+      "clue": "برادر پدر",
+      "dir": "across",
+      "row": 7,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ک",
+     "م",
+     "چ",
+     "ا",
+     "ن",
+     "ه"
+    ],
+    "targets": [
+     "چانه",
+     "کمان",
+     "نامه",
+     "کمانچه"
+    ],
+    "bonus": [
+     "چاه",
+     "چمن",
+     "چکمه",
+     "کاه",
+     "ماه",
+     "نام",
+     "نمک"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "ماده‌ی براق و رسانا. این چیست؟",
+    "answers": [
+     "فلز"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ف» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "و",
+     "ی",
+     "ر",
+     "ر",
+     "ح"
+    ],
+    "targets": [
+     "روی",
+     "سرو",
+     "سیر",
+     "روسری"
+    ],
+    "bonus": [],
+    "decoyIdx": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ بیشه‌ی نی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "م",
+     "ا",
+     "د",
+     "ن",
+     "د",
+     "و"
+    ],
+    "targets": [
+     "دما",
+     "دامن",
+     "مداد",
+     "دماوند"
+    ],
+    "bonus": [
+     "داد",
+     "دام",
+     "دود",
+     "نام",
+     "نود"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "حلیم",
+      "clue": "غذای گندم و گوشت کوبیده",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "بیدمجنون",
+      "clue": "درخت با شاخه‌های آویخته",
+      "dir": "across",
+      "row": 3,
+      "col": 1
+     },
+     {
+      "answer": "دریاچه",
+      "clue": "آب ایستاده‌ی میان خشکی",
+      "dir": "down",
+      "row": 3,
+      "col": 3
+     },
+     {
+      "answer": "پودینگ",
+      "clue": "دسر نرم و شیرین",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "رنگ و بو دارد ولی پوشاکش را از زمین نگرفته؛ زنبور به دیدارش می‌آید.",
+    "answers": [
+     "گل"
+    ],
+    "hint": "بهار پر از اوست."
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "س",
+     "م",
+     "ت",
+     "ح",
+     "ا"
+    ],
+    "targets": [
+     "اتم",
+     "تاس",
+     "ماست",
+     "تمساح"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«شریک زندگی» — کدام واژه است؟",
+    "answers": [
+     "همسر"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ه» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ا",
+     "پ",
+     "ر",
+     "و"
+    ],
+    "targets": [
+     "راز",
+     "روز",
+     "زار",
+     "پرواز"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "فنجان",
+      "clue": "جام کوچک چای یا قهوه",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "بهمن",
+      "clue": "ماه یازدهم",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "تنقلات",
+      "clue": "خوراکی بین وعده‌ها",
+      "dir": "across",
+      "row": 4,
+      "col": 2
+     },
+     {
+      "answer": "ازگیل",
+      "clue": "میوه‌ی کوچک و قهوه‌ای پاییزی",
+      "dir": "down",
+      "row": 4,
+      "col": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ج",
+     "ا",
+     "و",
+     "ن",
+     "و",
+     "ن"
+    ],
+    "targets": [
+     "جان",
+     "نان",
+     "جوان",
+     "نوجوان"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: محافظ جنگجو.",
+    "answers": [
+     "سپر"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «س» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ل",
+     "ط",
+     "ا",
+     "ه",
+     "گ",
+     "خ"
+    ],
+    "targets": [
+     "خانه",
+     "لانه",
+     "نهال",
+     "گلخانه"
+    ],
+    "bonus": [
+     "خاله",
+     "طلا",
+     "نخل"
+    ],
+    "decoyIdx": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": 188,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "سرکه",
+      "clue": "مایع ترش برای سالاد",
+      "dir": "across",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "کرمان",
+      "clue": "شهر ارگ بم و زیره",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "چمدان",
+      "clue": "جای بستن لباس سفر",
+      "dir": "across",
+      "row": 2,
+      "col": 4
+     },
+     {
+      "answer": "فلامینگو",
+      "clue": "پرنده‌ی صورتی بلندپا",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 189,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ب",
+     "م",
+     "ا",
+     "ن",
+     "ز"
+    ],
+    "targets": [
+     "بازی",
+     "زمین",
+     "زیبا",
+     "میزبان"
+    ],
+    "bonus": [
+     "باز",
+     "بام",
+     "زبان",
+     "زمان",
+     "میز",
+     "نام",
+     "ناز",
+     "نیم",
+     "بنا"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 190,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت‌های صنوبر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "ر",
+     "ه",
+     "و",
+     "ش"
+    ],
+    "targets": [
+     "بره",
+     "روش",
+     "هوش",
+     "بوشهر"
+    ],
+    "bonus": [
+     "شهر"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "هر روز به سفره می‌آید و بی‌او هیچ سفره‌ای کامل نیست.",
+    "answers": [
+     "نان"
+    ],
+    "hint": "از آرد پخته می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ق",
+     "ک",
+     "ی",
+     "ا",
+     "ن"
+    ],
+    "targets": [
+     "ران",
+     "قرن",
+     "یار",
+     "قناری"
+    ],
+    "bonus": [
+     "کار",
+     "کنار"
+    ],
+    "decoyIdx": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "پیامک",
+      "clue": "نامه‌ی کوتاه گوشی",
+      "dir": "down",
+      "row": 0,
+      "col": 7
+     },
+     {
+      "answer": "تاریخ",
+      "clue": "دانش گذشته",
+      "dir": "across",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "ترس",
+      "clue": "احساس هراس",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "انجیر",
+      "clue": "میوه‌ی شیرین پرتخم",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ه",
+     "م",
+     "ن",
+     "ا"
+    ],
+    "targets": [
+     "دانه",
+     "دهان",
+     "نامه",
+     "همدان"
+    ],
+    "bonus": [
+     "دام",
+     "دامن",
+     "ماه",
+     "نام",
+     "هند",
+     "دما"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 194,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پدر رستم. این چیست؟",
+    "answers": [
+     "زال"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ز» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "س",
+     "ه",
+     "ف",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "ران",
+     "هنر",
+     "سفره",
+     "فرانسه"
+    ],
+    "bonus": [
+     "راه",
+     "سفر",
+     "اره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کودک",
+      "clue": "بچه‌ی کم‌سن",
+      "dir": "across",
+      "row": 0,
+      "col": 1
+     },
+     {
+      "answer": "دقیقه",
+      "clue": "شصت ثانیه",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "جزیره",
+      "clue": "خشکی‌ای که دورش را آب گرفته",
+      "dir": "across",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "چانه",
+      "clue": "پایین‌ترین بخش صورت",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ر",
+     "ت",
+     "غ",
+     "ش",
+     "م"
+    ],
+    "targets": [
+     "رشت",
+     "شتر",
+     "مرغ",
+     "شترمرغ"
+    ],
+    "bonus": [
+     "متر"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«عصبانیت» — کدام واژه است؟",
+    "answers": [
+     "خشم"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «خ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "ی",
+     "ج",
+     "ر",
+     "ز"
+    ],
+    "targets": [
+     "ریز",
+     "ریه",
+     "زیر",
+     "جزیره"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "land": 2,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "پیر درخت‌ها",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "گ",
+     "م",
+     "و",
+     "ش",
+     "ل",
+     "ا",
+     "ر",
+     "ک",
+     "م"
+    ],
+    "targets": [
+     "کار",
+     "کرم",
+     "کلم",
+     "کمر",
+     "مارمولک"
+    ],
+    "bonus": [
+     "رام",
+     "روش",
+     "شکر",
+     "شام",
+     "شال",
+     "شلوار",
+     "گاو",
+     "گرم",
+     "گلو",
+     "گوش",
+     "مار",
+     "موش",
+     "کشور",
+     "گرما"
+    ],
+    "decoyIdx": [
+     0,
+     3
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "داور",
+      "clue": "مسابقه را قضاوت می‌کند",
+      "dir": "across",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "امید",
+      "clue": "چشم‌داشت به آینده",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "کلم",
+      "clue": "سبزی گرد و پر لایه",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "متر",
+      "clue": "ابزار اندازه‌گیری طول",
+      "dir": "down",
+      "row": 1,
+      "col": 2
+     },
+     {
+      "answer": "تقویم",
+      "clue": "روزهای سال در آن آمده",
+      "dir": "across",
+      "row": 2,
+      "col": 2
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "اگر نباشد غذا بی‌مزه است و اگر زیاد باشد تلخ و ناخوردنی.",
+    "answers": [
+     "نمک"
+    ],
+    "hint": "شور است."
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: حشره‌ی جهنده‌ی سبز.",
+    "answers": [
+     "ملخ"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «م» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 201,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "ح",
+     "س",
+     "ه",
+     "ی",
+     "م",
+     "ا"
+    ],
+    "targets": [
+     "سایه",
+     "ماسه",
+     "ماهی",
+     "همسایه"
+    ],
+    "bonus": [
+     "سیم",
+     "سیاه",
+     "ماه",
+     "یاس"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 202,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "سفید است ولی برف نیست؛ در چای آب می‌شود و شیرین می‌کند.",
+    "answers": [
+     "شکر"
+    ],
+    "hint": "در قندان است."
+   }
+  ]
+ },
+ {
+  "id": 203,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ب",
+     "گ",
+     "ل",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "ابر",
+     "دار",
+     "گلاب",
+     "بالگرد"
+    ],
+    "bonus": [
+     "باد",
+     "بار",
+     "بال",
+     "برگ",
+     "گرد"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 204,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "جارو",
+      "clue": "برای تمیز کردن کف",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "شانه",
+      "clue": "محل اتصال بازو به تن",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     },
+     {
+      "answer": "آفریقا",
+      "clue": "قاره‌ی صحرای بزرگ",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "مهره",
+      "clue": "قطعه‌ی بازی",
+      "dir": "across",
+      "row": 4,
+      "col": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 205,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "گ",
+     "ک",
+     "ج",
+     "ب",
+     "ن"
+    ],
+    "targets": [
+     "جشن",
+     "جنگ",
+     "گنج",
+     "گنجشک"
+    ],
+    "bonus": [],
+    "decoyIdx": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": 206,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "فرزند فرزند. این چیست؟",
+    "answers": [
+     "نوه"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ن» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 207,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ش",
+     "ه",
+     "و",
+     "ف",
+     "ک"
+    ],
+    "targets": [
+     "کفش",
+     "کوه",
+     "هوش",
+     "شکوفه"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 208,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "باقلوا",
+      "clue": "شیرینی لایه‌لایه با مغز بادام",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "کمد",
+      "clue": "جای نگه‌داری لباس",
+      "dir": "down",
+      "row": 1,
+      "col": 2
+     },
+     {
+      "answer": "وزنه",
+      "clue": "ورزشکاران بلندش می‌کنند",
+      "dir": "down",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "زردآلو",
+      "clue": "میوه‌ی نارنجی با هسته‌ی بزرگ",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 209,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ت",
+     "خ",
+     "ن",
+     "ش",
+     "و",
+     "ه"
+    ],
+    "targets": [
+     "نوه",
+     "هشت",
+     "هوش",
+     "نوشته"
+    ],
+    "bonus": [
+     "خون",
+     "خوشه"
+    ],
+    "decoyIdx": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": 210,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت کهن",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "م",
+     "ه",
+     "آ",
+     "ب",
+     "ی"
+    ],
+    "targets": [
+     "آبی",
+     "بوم",
+     "میوه",
+     "آبمیوه"
+    ],
+    "bonus": [
+     "آهو",
+     "بوی"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«احساس هراس» — کدام واژه است؟",
+    "answers": [
+     "ترس"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ت» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 211,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ز",
+     "ب",
+     "ر",
+     "ا",
+     "ا"
+    ],
+    "targets": [
+     "بار",
+     "باز",
+     "ابزار",
+     "بازار"
+    ],
+    "bonus": [
+     "ابر",
+     "راز",
+     "زار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "ایستگاه",
+      "clue": "جای توقف قطار یا اتوبوس",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "کتیبه",
+      "clue": "نوشته‌ی کنده‌شده بر سنگ",
+      "dir": "across",
+      "row": 1,
+      "col": 3
+     },
+     {
+      "answer": "شادی",
+      "clue": "احساس خوش",
+      "dir": "down",
+      "row": 3,
+      "col": 3
+     },
+     {
+      "answer": "آبمیوه",
+      "clue": "نوشیدنی از فشردن میوه",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 213,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ط",
+     "ر",
+     "ا",
+     "د",
+     "ع"
+    ],
+    "targets": [
+     "رعد",
+     "عطر",
+     "عطار",
+     "عطارد"
+    ],
+    "bonus": [
+     "دار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 214,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "شیرین‌ترین شیره‌ای که کوچک‌ترین کارگران عالم برایت می‌سازند.",
+    "answers": [
+     "عسل"
+    ],
+    "hint": "در کندو درست می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 215,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "واژه‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ش",
+     "ر",
+     "ا",
+     "گ"
+    ],
+    "targets": [
+     "ران",
+     "رنگ",
+     "شنا",
+     "گرانش"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 216,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "فرچه",
+      "clue": "ابزار تمیز کردن با موی سخت",
+      "dir": "across",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "چغندر",
+      "clue": "ریشه‌ی سرخ",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "ضحاک",
+      "clue": "شاه ماردوش",
+      "dir": "down",
+      "row": 1,
+      "col": 5
+     },
+     {
+      "answer": "رودکی",
+      "clue": "پدر شعر فارسی",
+      "dir": "across",
+      "row": 4,
+      "col": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 217,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "خ",
+     "ط",
+     "ه",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "اره",
+     "خار",
+     "راه",
+     "خاطره"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 218,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: شیرین‌کننده‌ی چای.",
+    "answers": [
+     "قند"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ق» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 219,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "گ",
+     "ه",
+     "ب",
+     "ر",
+     "م"
+    ],
+    "targets": [
+     "بره",
+     "مهر",
+     "گربه",
+     "همبرگر"
+    ],
+    "bonus": [
+     "برگ",
+     "گرم",
+     "گره"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 220,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ پناهگاه آهو",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "م",
+     "ا",
+     "ی",
+     "ر",
+     "و"
+    ],
+    "targets": [
+     "روی",
+     "ماهی",
+     "میوه",
+     "ارومیه"
+    ],
+    "bonus": [
+     "راه",
+     "رام",
+     "ماه",
+     "مار",
+     "مهر",
+     "هوا",
+     "یار",
+     "اره",
+     "ریه"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "پلاستیک",
+      "clue": "ماده‌ی سبک مصنوعی",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "مرتع",
+      "clue": "چراگاه",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     },
+     {
+      "answer": "تیر",
+      "clue": "ابزار تیراندازی",
+      "dir": "down",
+      "row": 5,
+      "col": 4
+     },
+     {
+      "answer": "کلید‌برق",
+      "clue": "خاموش و روشن می‌کند",
+      "dir": "across",
+      "row": 6,
+      "col": 2
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "کشور دیوار بزرگ. این چیست؟",
+    "answers": [
+     "چین"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «چ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 221,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ا",
+     "ب",
+     "ه",
+     "م"
+    ],
+    "targets": [
+     "بام",
+     "ماه",
+     "ماهی",
+     "بامیه"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 222,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "سفید است و از گاو می‌آید؛ اگر بجوشانی ماست و پنیر و کره می‌شود.",
+    "answers": [
+     "شیر"
+    ],
+    "hint": "بچه‌ها هر صبح می‌نوشند."
+   }
+  ]
+ },
+ {
+  "id": 223,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "ا",
+     "ب",
+     "ع",
+     "ی"
+    ],
+    "targets": [
+     "ابر",
+     "بار",
+     "یار",
+     "رباعی"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 224,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "خانه",
+      "clue": "جایی که در آن زندگی می‌کنیم",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "رود",
+      "clue": "آبی که از کوه به دریا می‌رود",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "طاووس",
+      "clue": "پرنده‌ای با دمی رنگارنگ و گسترده",
+      "dir": "across",
+      "row": 1,
+      "col": 3
+     },
+     {
+      "answer": "ثانیه",
+      "clue": "کوتاه‌ترین واحد زمان روزمره",
+      "dir": "across",
+      "row": 3,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 225,
+  "land": 2,
+  "kind": "special",
+  "difficulty": "hard",
+  "title": "شتاب در آب‌گیر کوچک",
+  "timeLimit": 420,
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "گ",
+     "ر",
+     "ش",
+     "ا",
+     "د"
+    ],
+    "targets": [
+     "دار",
+     "شاد",
+     "گرد",
+     "شاگرد"
+    ],
+    "bonus": []
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "افغانستان",
+      "clue": "همسایه‌ی شرقی ایران",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "آذر",
+      "clue": "ماه نهم سال",
+      "dir": "down",
+      "row": 2,
+      "col": 1
+     },
+     {
+      "answer": "باگت",
+      "clue": "نان بلند فرانسوی",
+      "dir": "down",
+      "row": 3,
+      "col": 6
+     },
+     {
+      "answer": "عرق‌نعنا",
+      "clue": "نوشیدنی خنک خوش‌بوی دارویی",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 226,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "«راه باریک میان خانه‌ها» — کدام واژه است؟",
+    "answers": [
+     "کوچه"
+    ],
+    "hint": "پاسخ چهار حرف دارد و با «ک» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ت",
+     "ی",
+     "ر",
+     "ا",
+     "ب"
+    ],
+    "targets": [
+     "بار",
+     "تار",
+     "ربات",
+     "باتری"
+    ],
+    "bonus": [
+     "ابر",
+     "تاب",
+     "تیر",
+     "تبر",
+     "یار",
+     "بیت"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 228,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "شاهنامه",
+      "clue": "حماسه‌ی بزرگ ایران",
+      "dir": "down",
+      "row": 0,
+      "col": 3
+     },
+     {
+      "answer": "همسایه",
+      "clue": "کسی که در خانه‌ی کناری زندگی می‌کند",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "یخچال",
+      "clue": "خنک نگه می‌دارد",
+      "dir": "across",
+      "row": 4,
+      "col": 0
+     },
+     {
+      "answer": "قاره",
+      "clue": "بخش بزرگ خشکی جهان",
+      "dir": "across",
+      "row": 6,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 229,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "پ",
+     "ه",
+     "ن",
+     "د"
+    ],
+    "targets": [
+     "هنر",
+     "پرده",
+     "رنده",
+     "پرنده"
+    ],
+    "bonus": [
+     "پدر",
+     "نرد",
+     "دره",
+     "هند"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 230,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ بیشه‌ی نی",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ه",
+     "س",
+     "ر",
+     "ی"
+    ],
+    "targets": [
+     "ساری",
+     "سایه",
+     "سیاه",
+     "سیاره"
+    ],
+    "bonus": [
+     "راه",
+     "سیر",
+     "یار",
+     "یاس",
+     "اره",
+     "ریه"
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: برای بالا رفتن از طبقه.",
+    "answers": [
+     "پله"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «پ» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 231,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ا",
+     "ر",
+     "ت",
+     "ف",
+     "ک"
+    ],
+    "targets": [
+     "فکر",
+     "کار",
+     "کتف",
+     "کفتار"
+    ],
+    "bonus": [
+     "تار"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 232,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "کلاغ",
+      "clue": "پرنده‌ی سیاه",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "میزبان",
+      "clue": "پذیرای مهمان",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     },
+     {
+      "answer": "نظامی",
+      "clue": "سراینده‌ی خمسه",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "ساز",
+      "clue": "وسیله‌ی نواختن",
+      "dir": "across",
+      "row": 5,
+      "col": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 233,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ه",
+     "م",
+     "ا",
+     "و",
+     "ن"
+    ],
+    "targets": [
+     "نام",
+     "نوه",
+     "نامه",
+     "هامون"
+    ],
+    "bonus": [
+     "ماه",
+     "هوا"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ صبح مه‌آلود",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "سرخ یا زرد است؛ آدم و حوا هم او را دوست داشتند. هر روزش یک پزشک را دور می‌کند.",
+    "answers": [
+     "سیب"
+    ],
+    "hint": "میوه‌ی پاییزی است."
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ن",
+     "ف",
+     "س",
+     "ا",
+     "ز",
+     "ن",
+     "ج"
+    ],
+    "targets": [
+     "جان",
+     "نان",
+     "فنجان",
+     "فسنجان"
+    ],
+    "bonus": [
+     "ساز",
+     "ناز",
+     "زنجان"
+    ],
+    "decoyIdx": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "جدولِ چراگاه",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "تنور",
+      "clue": "جای پختن نان سنتی",
+      "dir": "down",
+      "row": 0,
+      "col": 5
+     },
+     {
+      "answer": "هفت‌سین",
+      "clue": "سفره‌ی نوروزی",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "سیم",
+      "clue": "برق از آن می‌گذرد",
+      "dir": "down",
+      "row": 1,
+      "col": 3
+     },
+     {
+      "answer": "رباعی",
+      "clue": "شعر چهارپاره‌ی کوتاه",
+      "dir": "across",
+      "row": 3,
+      "col": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 237,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "چ",
+     "ل",
+     "ه",
+     "ک"
+    ],
+    "targets": [
+     "چلو",
+     "کوه",
+     "کوچه",
+     "کلوچه"
+    ],
+    "bonus": [
+     "هلو"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 238,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "چیستانِ چراگاه",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "خواهر پدر. این چیست؟",
+    "answers": [
+     "عمه"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ع» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 239,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "د",
+     "ا",
+     "ب",
+     "ر",
+     "ف",
+     "ر"
+    ],
+    "targets": [
+     "ابر",
+     "باد",
+     "بار",
+     "برادر"
+    ],
+    "bonus": [
+     "برف",
+     "دار",
+     "فردا"
+    ],
+    "decoyIdx": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": 240,
+  "land": 2,
+  "kind": "combo",
+  "difficulty": "combo",
+  "title": "آزمونِ درخت‌های صنوبر",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ف",
+     "م",
+     "س",
+     "ر",
+     "ا"
+    ],
+    "targets": [
+     "رام",
+     "سفر",
+     "سرما",
+     "مسافر"
+    ],
+    "bonus": [
+     "مار"
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "عینک",
+      "clue": "برای بهتر دیدن",
+      "dir": "down",
+      "row": 0,
+      "col": 4
+     },
+     {
+      "answer": "خلبان",
+      "clue": "هواپیما را می‌راند",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "برقی",
+      "clue": "وابسته به الکتریسیته",
+      "dir": "down",
+      "row": 2,
+      "col": 2
+     },
+     {
+      "answer": "کمان",
+      "clue": "تیر را با آن می‌اندازند",
+      "dir": "across",
+      "row": 3,
+      "col": 4
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "«میوه‌ی پرکرک و آبدار تابستانی» — کدام واژه است؟",
+    "answers": [
+     "هلو"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ه» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 241,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ر",
+     "پ",
+     "ت",
+     "ر",
+     "ا",
+     "س"
+    ],
+    "targets": [
+     "پسر",
+     "ترس",
+     "سپر",
+     "پرستار"
+    ],
+    "bonus": [
+     "تار",
+     "تاس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 242,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "معمای کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "نارنجی‌ام و زیر خاک پنهان؛ خرگوش مرا دوست دارد.",
+    "answers": [
+     "هویج"
+    ],
+    "hint": "ریشه‌ی خوراکی است."
+   }
+  ]
+ },
+ {
+  "id": 243,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های چشمه‌ی سبز",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ب",
+     "و",
+     "ل",
+     "ا",
+     "ی"
+    ],
+    "targets": [
+     "بال",
+     "بوی",
+     "بیل",
+     "لوبیا"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 244,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "تقاطعِ کلبه‌ی هیزم‌شکن",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "گاو",
+      "clue": "حیوانی که شیر می‌دهد",
+      "dir": "down",
+      "row": 0,
+      "col": 6
+     },
+     {
+      "answer": "قزوین",
+      "clue": "شهر پایتخت قدیم صفویان",
+      "dir": "across",
+      "row": 2,
+      "col": 4
+     },
+     {
+      "answer": "قفسه",
+      "clue": "تخته‌های روی هم برای چیدن کتاب",
+      "dir": "down",
+      "row": 2,
+      "col": 4
+     },
+     {
+      "answer": "ملاقه",
+      "clue": "برای کشیدن سوپ",
+      "dir": "across",
+      "row": 5,
+      "col": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 245,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های کنار مرداب",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "و",
+     "ش",
+     "ی",
+     "خ",
+     "د",
+     "ر"
+    ],
+    "targets": [
+     "دور",
+     "خورش",
+     "شوید",
+     "خورشید"
+    ],
+    "bonus": [
+     "خرد",
+     "خود",
+     "دیر",
+     "رود",
+     "روش",
+     "روی",
+     "ریش",
+     "شیر"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 246,
+  "land": 2,
+  "kind": "riddle",
+  "difficulty": "normal",
+  "title": "معمای سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "riddle",
+    "question": "پاسخ را بیاب: آبادی بزرگ.",
+    "answers": [
+     "شهر"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ش» آغاز می‌شود."
+   }
+  ]
+ },
+ {
+  "id": 247,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های غروب جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "ت",
+     "پ",
+     "ا",
+     "ز"
+    ],
+    "targets": [
+     "تیز",
+     "زیپ",
+     "پیاز",
+     "پیتزا"
+    ],
+    "bonus": []
+   }
+  ]
+ },
+ {
+  "id": 248,
+  "land": 2,
+  "kind": "crossword",
+  "difficulty": "normal",
+  "title": "تقاطعِ سنگفرش جنگل",
+  "parts": [
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "رستم",
+      "clue": "پهلوان بزرگ شاهنامه",
+      "dir": "down",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "answer": "کیلو",
+      "clue": "هزار گرم",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "سپیده",
+      "clue": "روشنایی پیش از برآمدن خورشید",
+      "dir": "across",
+      "row": 1,
+      "col": 0
+     },
+     {
+      "answer": "هوا",
+      "clue": "آنچه تنفس می‌کنیم",
+      "dir": "down",
+      "row": 1,
+      "col": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 249,
+  "land": 2,
+  "kind": "letters",
+  "difficulty": "normal",
+  "title": "برگ‌های دشت شقایق",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ت",
+     "س",
+     "ی",
+     "ب",
+     "ن",
+     "و"
+    ],
+    "targets": [
+     "بیست",
+     "ستون",
+     "بستنی",
+     "بیستون"
+    ],
+    "bonus": [
+     "بوی",
+     "سیب",
+     "بیت",
+     "تنیس"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "land": 2,
+  "kind": "boss",
+  "difficulty": "boss",
+  "title": "فرمانروای حروف جنگل",
+  "parts": [
+   {
+    "type": "letters",
+    "letters": [
+     "ی",
+     "و",
+     "ا",
+     "گ",
+     "ه",
+     "ط",
+     "م",
+     "پ",
+     "ا"
+    ],
+    "targets": [
+     "هوا",
+     "پیام",
+     "ماهی",
+     "میوه",
+     "هواپیما"
+    ],
+    "bonus": [
+     "گاو",
+     "گیاه",
+     "ماه"
+    ],
+    "decoyIdx": [
+     3,
+     5
+    ]
+   },
+   {
+    "type": "crossword",
+    "entries": [
+     {
+      "answer": "بنا",
+      "clue": "ساختمان می‌سازد",
+      "dir": "down",
+      "row": 0,
+      "col": 2
+     },
+     {
+      "answer": "چراغ‌قوه",
+      "clue": "روشنایی دستی باتری‌دار",
+      "dir": "across",
+      "row": 2,
+      "col": 0
+     },
+     {
+      "answer": "قصیده",
+      "clue": "شعر بلند ستایشی",
+      "dir": "down",
+      "row": 2,
+      "col": 4
+     },
+     {
+      "answer": "پاییز",
+      "clue": "فصل ریزش برگ‌ها",
+      "dir": "across",
+      "row": 4,
+      "col": 1
+     },
+     {
+      "answer": "پیام",
+      "clue": "آنچه به کسی می‌فرستند",
+      "dir": "down",
+      "row": 4,
+      "col": 1
+     }
+    ]
+   },
+   {
+    "type": "riddle",
+    "question": "دور عکس. این چیست؟",
+    "answers": [
+     "قاب"
+    ],
+    "hint": "پاسخ سه حرف دارد و با «ق» آغاز می‌شود."
+   },
+   {
+    "type": "riddle",
+    "question": "پوست زرد دارد و اگر زیر پا بیفتد زمین می‌خوری.",
+    "answers": [
+     "موز"
+    ],
+    "hint": "میوه‌ی گرمسیری و خمیده است."
+   }
+  ]
+ }
+]
