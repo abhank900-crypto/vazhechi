@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "vazhechi-github-upload*.zip"
+      - ".github/workflows/import-project.yml"
 
 permissions:
   contents: write
