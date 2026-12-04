@@ -4,14 +4,13 @@ on:
   push:
     branches: [main]
     paths:
-      - "vazhechi-github-upload.zip"
+      - "vazhechi-github-upload*.zip"
 
 permissions:
   contents: write
 
 jobs:
   import:
-    if: ${{ hashFiles('vazhechi-github-upload.zip') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,12 +20,13 @@ jobs:
 
       - name: Extract project into repository root
         run: |
-          test -f vazhechi-github-upload.zip
+          archive="$(find . -maxdepth 1 -type f -name 'vazhechi-github-upload*.zip' -print -quit)"
+          test -n "$archive"
           mkdir -p /tmp/vazhechi-import
-          unzip -q vazhechi-github-upload.zip -d /tmp/vazhechi-import
+          unzip -q "$archive" -d /tmp/vazhechi-import
           test -d /tmp/vazhechi-import/vazhechi
           rsync -a --exclude='.git' /tmp/vazhechi-import/vazhechi/ ./
-          rm vazhechi-github-upload.zip
+          rm "$archive"
 
       - name: Commit imported project
         run: |
